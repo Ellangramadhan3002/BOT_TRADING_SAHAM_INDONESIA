@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "updated": "2025-04-25",
+    "exchange": "IDX (BEI)",
+    "description": "Daftar saham Indonesia untuk AutoTrader IDX"
+  },
+  "lq45": [
+    {"ticker": "BBCA.JK", "name": "Bank Central Asia", "sector": "Perbankan", "price_range": "high"},
+    {"ticker": "BBRI.JK", "name": "Bank Rakyat Indonesia", "sector": "Perbankan", "price_range": "medium"},
+    {"ticker": "BMRI.JK", "name": "Bank Mandiri", "sector": "Perbankan", "price_range": "medium"},
+    {"ticker": "TLKM.JK", "name": "Telkom Indonesia", "sector": "Telekomunikasi", "price_range": "medium"},
+    {"ticker": "ASII.JK", "name": "Astra International", "sector": "Otomotif", "price_range": "medium"},
+    {"ticker": "UNTR.JK", "name": "United Tractors", "sector": "Alat Berat", "price_range": "high"},
+    {"ticker": "ICBP.JK", "name": "Indofood CBP", "sector": "Konsumer", "price_range": "medium"},
+    {"ticker": "HMSP.JK", "name": "HM Sampoerna", "sector": "Rokok", "price_range": "low"},
+    {"ticker": "EXCL.JK", "name": "XL Axiata", "sector": "Telekomunikasi", "price_range": "low"},
+    {"ticker": "ANTM.JK", "name": "Aneka Tambang", "sector": "Pertambangan", "price_range": "low"},
+    {"ticker": "PTBA.JK", "name": "Bukit Asam", "sector": "Batubara", "price_range": "medium"},
+    {"ticker": "INCO.JK", "name": "Vale Indonesia", "sector": "Nikel", "price_range": "low"},
+    {"ticker": "BRIS.JK", "name": "Bank Syariah Indonesia", "sector": "Perbankan Syariah", "price_range": "medium"},
+    {"ticker": "GOTO.JK", "name": "GoTo Gojek Tokopedia", "sector": "Teknologi", "price_range": "low"},
+    {"ticker": "EMTK.JK", "name": "Elang Mahkota Teknologi", "sector": "Teknologi", "price_range": "medium"}
+  ],
+  "saham_murah": [
+    {"ticker": "GOTO.JK", "name": "GoTo Gojek Tokopedia", "sector": "Teknologi", "approx_price": 80},
+    {"ticker": "MNCN.JK", "name": "Media Nusantara Citra", "sector": "Media", "approx_price": 600},
+    {"ticker": "ANTM.JK", "name": "Aneka Tambang", "sector": "Pertambangan", "approx_price": 1500},
+    {"ticker": "HMSP.JK", "name": "HM Sampoerna", "sector": "Rokok", "approx_price": 700},
+    {"ticker": "EXCL.JK", "name": "XL Axiata", "sector": "Telekomunikasi", "approx_price": 1600},
+    {"ticker": "INCO.JK", "name": "Vale Indonesia", "sector": "Nikel", "approx_price": 3000},
+    {"ticker": "BSDE.JK", "name": "BSD City", "sector": "Properti", "approx_price": 1100},
+    {"ticker": "PWON.JK", "name": "Pakuwon Jati", "sector": "Properti", "approx_price": 450},
+    {"ticker": "SMGR.JK", "name": "Semen Indonesia", "sector": "Semen", "approx_price": 4000},
+    {"ticker": "WIKA.JK", "name": "Wijaya Karya", "sector": "Konstruksi", "approx_price": 400}
+  ],
+  "sektor_komoditas": [
+    {"ticker": "ADRO.JK", "name": "Adaro Energy", "sector": "Batubara"},
+    {"ticker": "PTBA.JK", "name": "Bukit Asam", "sector": "Batubara"},
+    {"ticker": "ITMG.JK", "name": "Indo Tambangraya Megah", "sector": "Batubara"},
+    {"ticker": "INCO.JK", "name": "Vale Indonesia", "sector": "Nikel"},
+    {"ticker": "ANTM.JK", "name": "Aneka Tambang", "sector": "Pertambangan"},
+    {"ticker": "HRUM.JK", "name": "Harum Energy", "sector": "Batubara"},
+    {"ticker": "AALI.JK", "name": "Astra Agro Lestari", "sector": "CPO"}
+  ]
+}

@@ -1,0 +1,1518 @@
+2026-04-25 16:26:20.884 | INFO     | __main__:main:193 - 📂 Working dir: D:\PROJEK SCALPING
+2026-04-25 16:26:20.884 | INFO     | __main__:main:194 - 🐍 Python: 3.10.11
+2026-04-25 16:26:20.885 | INFO     | __main__:main:195 - ⚙️  Mode: PAPER
+2026-04-25 16:26:20.886 | INFO     | __main__:main:207 - 🌐 Dashboard: http://localhost:8080
+2026-04-25 16:26:20.887 | INFO     | __main__:main:208 - 📌 Tekan Ctrl+C untuk berhenti
+
+2026-04-25 16:26:21.613 | INFO     | dashboard.server:run_server:168 - 🌐 Dashboard: http://localhost:8080
+2026-04-25 16:26:22.610 | INFO     | __main__:run_trading_engine:49 - 🔧 Inisialisasi engine komponen...
+2026-04-25 16:26:22.623 | WARNING  | engine.telegram_notif:__init__:33 - ⚠️ Telegram enabled tapi token/chat_id kosong di config.yaml
+2026-04-25 16:26:22.624 | INFO     | __main__:run_trading_engine:64 - 📋 Watchlist: 15 saham
+2026-04-25 16:26:22.624 | INFO     | __main__:run_trading_engine:65 - 💰 Modal: Rp 2,000,000
+2026-04-25 16:26:22.624 | INFO     | __main__:run_trading_engine:66 - 🤖 Mode: PAPER
+2026-04-25 16:26:22.624 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🚀 <b>AutoTrader IDX Aktif!</b>
+💰 Modal: Rp 2,000,000
+📋 Watchlist: 15 saham
+🔄 Mode: PAPER
+2026-04-25 16:26:24.357 | INFO     | dashboard.server:websocket_endpoint:54 - 🔌 Client connected. Total: 1
+2026-04-25 16:26:27.637 | INFO     | __main__:run_scan:75 - 🔍 Mulai scan pasar...
+2026-04-25 16:26:27.637 | INFO     | __main__:run_scan:78 - 📰 Menganalisis sentimen & berita...
+2026-04-25 16:26:27.637 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: crisis_group
+2026-04-25 16:26:29.311 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: geopolitical_monitor
+2026-04-25 16:26:31.244 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: world_monitor
+2026-04-25 16:26:31.686 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: detik_finance
+2026-04-25 16:26:31.982 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: bisnis_com
+2026-04-25 16:26:32.266 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: kontan
+2026-04-25 16:26:43.148 | ERROR    | dashboard.server:websocket_endpoint:67 - WS error: local variable '_clients' referenced before assignment
+2026-04-25 16:26:46.487 | INFO     | dashboard.server:websocket_endpoint:54 - 🔌 Client connected. Total: 1
+2026-04-25 16:26:47.510 | ERROR    | engine.sentiment:_fetch_gdelt:221 - ❌ GDELT error: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=Indonesia+economy+stock+market&mode=artlist&maxrecords=10&format=json&startdatetime=20260423162632 (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.gdeltproject.org', port=443) at 0x1c748aea860>, 'Connection to api.gdeltproject.org timed out. (connect timeout=15)'))
+2026-04-25 16:27:04.376 | INFO     | dashboard.server:websocket_endpoint:54 - 🔌 Client connected. Total: 2
+2026-04-25 16:27:22.440 | INFO     | engine.sentiment:analyze:115 - 📰 Sentiment: score=35.0 action=SELL news=40 geo_risk=critical
+2026-04-25 16:27:22.441 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>GEOPOLITICAL ALERT: CRITICAL</b>
+━━━━━━━━━━━━━━━━━━━
+⚠️ RISIKO TINGGI: Ketidakstabilan geopolit
+2026-04-25 16:27:22.442 | INFO     | engine.signal_engine:scan_all:201 - 🔍 Scanning 16 saham...
+2026-04-25 16:27:22.442 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBRI.JK (5m, 5d)
+2026-04-25 16:27:27.887 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BBRI.JK: HOLD (score=33.5)
+2026-04-25 16:27:27.887 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBCA.JK (5m, 5d)
+2026-04-25 16:27:28.096 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BBCA.JK: HOLD (score=41.6)
+2026-04-25 16:27:28.096 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TLKM.JK (5m, 5d)
+2026-04-25 16:27:28.280 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ TLKM.JK: HOLD (score=35.8)
+2026-04-25 16:27:28.280 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BMRI.JK (5m, 5d)
+2026-04-25 16:27:28.460 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BMRI.JK: HOLD (score=33.5)
+2026-04-25 16:27:28.461 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ASII.JK (5m, 5d)
+2026-04-25 16:27:28.645 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ASII.JK: HOLD (score=32.2)
+2026-04-25 16:27:28.646 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: GOTO.JK (5m, 5d)
+2026-04-25 16:27:28.794 | INFO     | engine.signal_engine:generate_signal:120 - 🔴 SIGNAL GOTO.JK: SELL @ 52 | Score: 29.0 | 38 lot
+2026-04-25 16:27:28.795 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BRIS.JK (5m, 5d)
+2026-04-25 16:27:28.947 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BRIS.JK: HOLD (score=33.5)
+2026-04-25 16:27:28.947 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EMTK.JK (5m, 5d)
+2026-04-25 16:27:29.111 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ EMTK.JK: HOLD (score=34.4)
+2026-04-25 16:27:29.111 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: PTBA.JK (5m, 5d)
+2026-04-25 16:27:29.365 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ PTBA.JK: HOLD (score=33.5)
+2026-04-25 16:27:29.366 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: INCO.JK (5m, 5d)
+2026-04-25 16:27:29.550 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ INCO.JK: HOLD (score=32.6)
+2026-04-25 16:27:29.550 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ANTM.JK (5m, 5d)
+2026-04-25 16:27:29.714 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ANTM.JK: HOLD (score=35.8)
+2026-04-25 16:27:29.715 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: UNTR.JK (5m, 5d)
+2026-04-25 16:27:29.887 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ UNTR.JK: HOLD (score=35.8)
+2026-04-25 16:27:29.888 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: HMSP.JK (5m, 5d)
+2026-04-25 16:27:30.056 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ HMSP.JK: HOLD (score=36.7)
+2026-04-25 16:27:30.056 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ICBP.JK (5m, 5d)
+2026-04-25 16:27:30.230 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ICBP.JK: HOLD (score=37.1)
+2026-04-25 16:27:30.230 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EXCL.JK (5m, 5d)
+2026-04-25 16:27:30.422 | INFO     | engine.signal_engine:generate_signal:120 - 🔴 SIGNAL EXCL.JK: SELL @ 3,070 | Score: 27.6 | 1 lot
+2026-04-25 16:27:30.423 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BNBR.JK (5m, 5d)
+2026-04-25 16:27:30.575 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BNBR.JK: HOLD (score=33.5)
+2026-04-25 16:27:30.576 | INFO     | engine.signal_engine:scan_all:227 - ✅ Scan selesai: 2 sinyal aktif dari 16 saham
+2026-04-25 16:27:30.578 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>SINYAL SELL</b> — GOTO.JK
+━━━━━━━━━━━━━━━━━━━
+💰 Entry   : <b>Rp 52</b>
+🛑 Stop Loss : Rp 54
+🎯 Ta
+2026-04-25 16:27:30.580 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>SINYAL SELL</b> — EXCL.JK
+━━━━━━━━━━━━━━━━━━━
+💰 Entry   : <b>Rp 3,070</b>
+🛑 Stop Loss : Rp 3,16
+2026-04-25 16:27:31.895 | INFO     | __main__:run_scan:158 - ✅ Scan selesai: 2 sinyal aktif
+2026-04-25 16:27:32.497 | ERROR    | dashboard.server:websocket_endpoint:67 - WS error: local variable '_clients' referenced before assignment
+2026-04-25 16:27:35.833 | INFO     | dashboard.server:websocket_endpoint:54 - 🔌 Client connected. Total: 2
+2026-04-25 16:27:40.694 | ERROR    | dashboard.server:websocket_endpoint:67 - WS error: local variable '_clients' referenced before assignment
+2026-04-25 16:27:44.017 | INFO     | dashboard.server:websocket_endpoint:54 - 🔌 Client connected. Total: 2
+2026-04-25 16:27:46.028 | ERROR    | dashboard.server:websocket_endpoint:67 - WS error: local variable '_clients' referenced before assignment
+2026-04-25 16:27:49.359 | INFO     | dashboard.server:websocket_endpoint:54 - 🔌 Client connected. Total: 2
+2026-04-25 16:27:49.483 | ERROR    | dashboard.server:websocket_endpoint:67 - WS error: local variable '_clients' referenced before assignment
+2026-04-25 16:27:52.797 | INFO     | dashboard.server:websocket_endpoint:54 - 🔌 Client connected. Total: 2
+2026-04-25 16:27:55.273 | ERROR    | dashboard.server:websocket_endpoint:67 - WS error: local variable '_clients' referenced before assignment
+2026-04-25 16:27:58.610 | INFO     | dashboard.server:websocket_endpoint:54 - 🔌 Client connected. Total: 2
+2026-04-25 16:28:19.844 | INFO     | dashboard.server:websocket_endpoint:64 - 🔌 Client disconnected. Total: 1
+2026-04-25 16:28:20.191 | INFO     | dashboard.server:websocket_endpoint:54 - 🔌 Client connected. Total: 2
+2026-04-25 16:30:55.059 | INFO     | dashboard.server:websocket_endpoint:64 - 🔌 Client disconnected. Total: 1
+2026-04-25 16:30:55.524 | INFO     | dashboard.server:websocket_endpoint:54 - 🔌 Client connected. Total: 2
+2026-04-25 16:31:24.457 | ERROR    | dashboard.server:websocket_endpoint:67 - WS error: local variable '_clients' referenced before assignment
+2026-04-25 16:31:27.787 | INFO     | dashboard.server:websocket_endpoint:54 - 🔌 Client connected. Total: 2
+2026-04-25 16:31:32.125 | INFO     | __main__:run_scan:75 - 🔍 Mulai scan pasar...
+2026-04-25 16:31:32.125 | INFO     | __main__:run_scan:78 - 📰 Menganalisis sentimen & berita...
+2026-04-25 16:31:32.125 | INFO     | engine.sentiment:analyze:115 - 📰 Sentiment: score=35.0 action=SELL news=40 geo_risk=critical
+2026-04-25 16:31:32.125 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>GEOPOLITICAL ALERT: CRITICAL</b>
+━━━━━━━━━━━━━━━━━━━
+⚠️ RISIKO TINGGI: Ketidakstabilan geopolit
+2026-04-25 16:31:32.125 | INFO     | engine.signal_engine:scan_all:201 - 🔍 Scanning 17 saham...
+2026-04-25 16:31:32.125 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBRI.JK (5m, 5d)
+2026-04-25 16:31:32.935 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BBRI.JK: HOLD (score=33.5)
+2026-04-25 16:31:32.935 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBCA.JK (5m, 5d)
+2026-04-25 16:31:33.243 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BBCA.JK: HOLD (score=41.6)
+2026-04-25 16:31:33.244 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TLKM.JK (5m, 5d)
+2026-04-25 16:31:33.553 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ TLKM.JK: HOLD (score=35.8)
+2026-04-25 16:31:33.553 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BMRI.JK (5m, 5d)
+2026-04-25 16:31:33.855 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BMRI.JK: HOLD (score=33.5)
+2026-04-25 16:31:33.855 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ASII.JK (5m, 5d)
+2026-04-25 16:31:34.154 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ASII.JK: HOLD (score=32.2)
+2026-04-25 16:31:34.154 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: GOTO.JK (5m, 5d)
+2026-04-25 16:31:34.453 | INFO     | engine.signal_engine:generate_signal:120 - 🔴 SIGNAL GOTO.JK: SELL @ 52 | Score: 29.0 | 38 lot
+2026-04-25 16:31:34.453 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BRIS.JK (5m, 5d)
+2026-04-25 16:31:34.760 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BRIS.JK: HOLD (score=33.5)
+2026-04-25 16:31:34.761 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EMTK.JK (5m, 5d)
+2026-04-25 16:31:35.078 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ EMTK.JK: HOLD (score=34.4)
+2026-04-25 16:31:35.078 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: PTBA.JK (5m, 5d)
+2026-04-25 16:31:35.389 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ PTBA.JK: HOLD (score=33.5)
+2026-04-25 16:31:35.389 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: INCO.JK (5m, 5d)
+2026-04-25 16:31:35.694 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ INCO.JK: HOLD (score=32.6)
+2026-04-25 16:31:35.694 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ANTM.JK (5m, 5d)
+2026-04-25 16:31:35.999 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ANTM.JK: HOLD (score=35.8)
+2026-04-25 16:31:35.999 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: UNTR.JK (5m, 5d)
+2026-04-25 16:31:36.307 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ UNTR.JK: HOLD (score=35.8)
+2026-04-25 16:31:36.307 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: HMSP.JK (5m, 5d)
+2026-04-25 16:31:36.612 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ HMSP.JK: HOLD (score=36.7)
+2026-04-25 16:31:36.613 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ICBP.JK (5m, 5d)
+2026-04-25 16:31:36.917 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ICBP.JK: HOLD (score=37.1)
+2026-04-25 16:31:36.917 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EXCL.JK (5m, 5d)
+2026-04-25 16:31:37.218 | INFO     | engine.signal_engine:generate_signal:120 - 🔴 SIGNAL EXCL.JK: SELL @ 3,070 | Score: 27.6 | 1 lot
+2026-04-25 16:31:37.219 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BNBR.JK (5m, 5d)
+2026-04-25 16:31:37.517 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BNBR.JK: HOLD (score=33.5)
+2026-04-25 16:31:37.517 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TMAS.JK (5m, 5d)
+2026-04-25 16:31:38.132 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ TMAS.JK: HOLD (score=33.0)
+2026-04-25 16:31:38.133 | INFO     | engine.signal_engine:scan_all:227 - ✅ Scan selesai: 2 sinyal aktif dari 17 saham
+2026-04-25 16:31:38.134 | INFO     | engine.order_executor:_paper_sell:72 - 📋 PAPER SELL: 38 lot GOTO.JK @ 52 | P&L: Rp 0
+2026-04-25 16:31:38.137 | INFO     | engine.risk_manager:record_entry:95 - 📝 Trade recorded: SELL 38 lot GOTO.JK @ 52
+2026-04-25 16:31:38.137 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 💸 <b>ORDER EXECUTED</b> [📋 PAPER]
+━━━━━━━━━━━━━━━━━━━
+📌 Saham  : <b>GOTO.JK</b>
+🔄 Action : <b>SELL</
+2026-04-25 16:31:38.137 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>SINYAL SELL</b> — GOTO.JK
+━━━━━━━━━━━━━━━━━━━
+💰 Entry   : <b>Rp 52</b>
+🛑 Stop Loss : Rp 54
+🎯 Ta
+2026-04-25 16:31:38.139 | INFO     | engine.order_executor:_paper_sell:72 - 📋 PAPER SELL: 1 lot EXCL.JK @ 3,070 | P&L: Rp 0
+2026-04-25 16:31:38.142 | INFO     | engine.risk_manager:record_entry:95 - 📝 Trade recorded: SELL 1 lot EXCL.JK @ 3,070
+2026-04-25 16:31:38.142 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 💸 <b>ORDER EXECUTED</b> [📋 PAPER]
+━━━━━━━━━━━━━━━━━━━
+📌 Saham  : <b>EXCL.JK</b>
+🔄 Action : <b>SELL</
+2026-04-25 16:31:38.142 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>SINYAL SELL</b> — EXCL.JK
+━━━━━━━━━━━━━━━━━━━
+💰 Entry   : <b>Rp 3,070</b>
+🛑 Stop Loss : Rp 3,16
+2026-04-25 16:31:42.930 | ERROR    | dashboard.server:websocket_endpoint:67 - WS error: local variable '_clients' referenced before assignment
+2026-04-25 16:31:43.128 | INFO     | engine.risk_manager:record_exit:125 - 📉 Trade closed: GOTO.JK PnL=Rp 0 (0.00%)
+2026-04-25 16:31:43.129 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 📉 <b>STOP_LOSS TRIGGERED</b>
+━━━━━━━━━━━━━━━━━━━
+📌 Saham : <b>GOTO.JK</b>
+💵 P&L   : <b>Rp +0</b>
+🕐 2
+2026-04-25 16:31:43.132 | INFO     | engine.risk_manager:record_exit:125 - 📉 Trade closed: EXCL.JK PnL=Rp 0 (0.00%)
+2026-04-25 16:31:43.133 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 📉 <b>STOP_LOSS TRIGGERED</b>
+━━━━━━━━━━━━━━━━━━━
+📌 Saham : <b>EXCL.JK</b>
+💵 P&L   : <b>Rp +0</b>
+🕐 2
+2026-04-25 16:31:43.133 | INFO     | __main__:run_scan:158 - ✅ Scan selesai: 2 sinyal aktif
+2026-04-25 16:31:46.262 | INFO     | dashboard.server:websocket_endpoint:54 - 🔌 Client connected. Total: 2
+2026-04-25 16:31:49.838 | ERROR    | dashboard.server:websocket_endpoint:67 - WS error: local variable '_clients' referenced before assignment
+2026-04-25 16:31:53.167 | INFO     | dashboard.server:websocket_endpoint:54 - 🔌 Client connected. Total: 2
+2026-04-25 16:32:33.928 | ERROR    | dashboard.server:websocket_endpoint:67 - WS error: local variable '_clients' referenced before assignment
+2026-04-25 16:32:37.259 | INFO     | dashboard.server:websocket_endpoint:54 - 🔌 Client connected. Total: 2
+2026-04-25 16:33:16.126 | ERROR    | dashboard.server:websocket_endpoint:67 - WS error: local variable '_clients' referenced before assignment
+2026-04-25 16:33:19.471 | INFO     | dashboard.server:websocket_endpoint:54 - 🔌 Client connected. Total: 2
+2026-04-25 16:34:03.537 | ERROR    | dashboard.server:websocket_endpoint:67 - WS error: local variable '_clients' referenced before assignment
+2026-04-25 16:34:06.856 | INFO     | dashboard.server:websocket_endpoint:54 - 🔌 Client connected. Total: 2
+2026-04-25 16:34:27.168 | ERROR    | dashboard.server:websocket_endpoint:67 - WS error: local variable '_clients' referenced before assignment
+2026-04-25 16:34:30.493 | INFO     | dashboard.server:websocket_endpoint:54 - 🔌 Client connected. Total: 2
+2026-04-25 16:34:34.171 | ERROR    | dashboard.server:websocket_endpoint:67 - WS error: local variable '_clients' referenced before assignment
+2026-04-25 16:34:37.503 | INFO     | dashboard.server:websocket_endpoint:54 - 🔌 Client connected. Total: 2
+2026-04-25 16:35:42.518 | INFO     | dashboard.server:websocket_endpoint:64 - 🔌 Client disconnected. Total: 1
+2026-04-25 16:35:54.818 | ERROR    | dashboard.server:websocket_endpoint:67 - WS error: local variable '_clients' referenced before assignment
+2026-04-25 16:35:58.143 | INFO     | dashboard.server:websocket_endpoint:54 - 🔌 Client connected. Total: 1
+2026-04-25 16:36:10.433 | ERROR    | dashboard.server:websocket_endpoint:67 - WS error: local variable '_clients' referenced before assignment
+2026-04-25 16:36:13.765 | INFO     | dashboard.server:websocket_endpoint:54 - 🔌 Client connected. Total: 1
+2026-04-25 16:36:43.398 | INFO     | __main__:run_scan:75 - 🔍 Mulai scan pasar...
+2026-04-25 16:36:43.398 | INFO     | __main__:run_scan:78 - 📰 Menganalisis sentimen & berita...
+2026-04-25 16:36:43.398 | INFO     | engine.sentiment:analyze:115 - 📰 Sentiment: score=35.0 action=SELL news=40 geo_risk=critical
+2026-04-25 16:36:43.398 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>GEOPOLITICAL ALERT: CRITICAL</b>
+━━━━━━━━━━━━━━━━━━━
+⚠️ RISIKO TINGGI: Ketidakstabilan geopolit
+2026-04-25 16:36:43.399 | INFO     | engine.signal_engine:scan_all:201 - 🔍 Scanning 15 saham...
+2026-04-25 16:36:43.399 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBRI.JK (5m, 5d)
+2026-04-25 16:36:43.588 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BBRI.JK: HOLD (score=33.5)
+2026-04-25 16:36:43.589 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBCA.JK (5m, 5d)
+2026-04-25 16:36:43.686 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BBCA.JK: HOLD (score=41.6)
+2026-04-25 16:36:43.686 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TLKM.JK (5m, 5d)
+2026-04-25 16:36:43.779 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ TLKM.JK: HOLD (score=35.8)
+2026-04-25 16:36:43.780 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BMRI.JK (5m, 5d)
+2026-04-25 16:36:43.868 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BMRI.JK: HOLD (score=33.5)
+2026-04-25 16:36:43.869 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ASII.JK (5m, 5d)
+2026-04-25 16:36:43.964 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ASII.JK: HOLD (score=32.2)
+2026-04-25 16:36:43.964 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: GOTO.JK (5m, 5d)
+2026-04-25 16:36:44.055 | INFO     | engine.signal_engine:generate_signal:120 - 🔴 SIGNAL GOTO.JK: SELL @ 52 | Score: 29.0 | 38 lot
+2026-04-25 16:36:44.055 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BRIS.JK (5m, 5d)
+2026-04-25 16:36:44.145 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BRIS.JK: HOLD (score=33.5)
+2026-04-25 16:36:44.146 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EMTK.JK (5m, 5d)
+2026-04-25 16:36:44.246 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ EMTK.JK: HOLD (score=34.4)
+2026-04-25 16:36:44.246 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: PTBA.JK (5m, 5d)
+2026-04-25 16:36:44.338 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ PTBA.JK: HOLD (score=33.5)
+2026-04-25 16:36:44.338 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: INCO.JK (5m, 5d)
+2026-04-25 16:36:44.436 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ INCO.JK: HOLD (score=32.6)
+2026-04-25 16:36:44.436 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ANTM.JK (5m, 5d)
+2026-04-25 16:36:44.523 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ANTM.JK: HOLD (score=35.8)
+2026-04-25 16:36:44.523 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: UNTR.JK (5m, 5d)
+2026-04-25 16:36:44.616 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ UNTR.JK: HOLD (score=35.8)
+2026-04-25 16:36:44.616 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: HMSP.JK (5m, 5d)
+2026-04-25 16:36:44.705 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ HMSP.JK: HOLD (score=36.7)
+2026-04-25 16:36:44.705 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ICBP.JK (5m, 5d)
+2026-04-25 16:36:44.807 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ICBP.JK: HOLD (score=37.1)
+2026-04-25 16:36:44.808 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EXCL.JK (5m, 5d)
+2026-04-25 16:36:44.900 | INFO     | engine.signal_engine:generate_signal:120 - 🔴 SIGNAL EXCL.JK: SELL @ 3,070 | Score: 27.6 | 1 lot
+2026-04-25 16:36:44.901 | INFO     | engine.signal_engine:scan_all:227 - ✅ Scan selesai: 2 sinyal aktif dari 15 saham
+2026-04-25 16:36:44.903 | INFO     | engine.order_executor:_paper_sell:72 - 📋 PAPER SELL: 38 lot GOTO.JK @ 52 | P&L: Rp 0
+2026-04-25 16:36:44.906 | INFO     | engine.risk_manager:record_entry:95 - 📝 Trade recorded: SELL 38 lot GOTO.JK @ 52
+2026-04-25 16:36:44.906 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 💸 <b>ORDER EXECUTED</b> [📋 PAPER]
+━━━━━━━━━━━━━━━━━━━
+📌 Saham  : <b>GOTO.JK</b>
+🔄 Action : <b>SELL</
+2026-04-25 16:36:44.906 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>SINYAL SELL</b> — GOTO.JK
+━━━━━━━━━━━━━━━━━━━
+💰 Entry   : <b>Rp 52</b>
+🛑 Stop Loss : Rp 54
+🎯 Ta
+2026-04-25 16:36:44.908 | INFO     | engine.order_executor:_paper_sell:72 - 📋 PAPER SELL: 1 lot EXCL.JK @ 3,070 | P&L: Rp 0
+2026-04-25 16:36:44.910 | INFO     | engine.risk_manager:record_entry:95 - 📝 Trade recorded: SELL 1 lot EXCL.JK @ 3,070
+2026-04-25 16:36:44.910 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 💸 <b>ORDER EXECUTED</b> [📋 PAPER]
+━━━━━━━━━━━━━━━━━━━
+📌 Saham  : <b>EXCL.JK</b>
+🔄 Action : <b>SELL</
+2026-04-25 16:36:44.910 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>SINYAL SELL</b> — EXCL.JK
+━━━━━━━━━━━━━━━━━━━
+💰 Entry   : <b>Rp 3,070</b>
+🛑 Stop Loss : Rp 3,16
+2026-04-25 16:36:45.980 | INFO     | engine.risk_manager:record_exit:125 - 📉 Trade closed: GOTO.JK PnL=Rp 0 (0.00%)
+2026-04-25 16:36:45.980 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 📉 <b>STOP_LOSS TRIGGERED</b>
+━━━━━━━━━━━━━━━━━━━
+📌 Saham : <b>GOTO.JK</b>
+💵 P&L   : <b>Rp +0</b>
+🕐 2
+2026-04-25 16:36:45.984 | INFO     | engine.risk_manager:record_exit:125 - 📉 Trade closed: EXCL.JK PnL=Rp 0 (0.00%)
+2026-04-25 16:36:45.985 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 📉 <b>STOP_LOSS TRIGGERED</b>
+━━━━━━━━━━━━━━━━━━━
+📌 Saham : <b>EXCL.JK</b>
+💵 P&L   : <b>Rp +0</b>
+🕐 2
+2026-04-25 16:36:45.985 | INFO     | __main__:run_scan:158 - ✅ Scan selesai: 2 sinyal aktif
+2026-04-25 16:41:46.253 | INFO     | __main__:run_scan:75 - 🔍 Mulai scan pasar...
+2026-04-25 16:41:46.253 | INFO     | __main__:run_scan:78 - 📰 Menganalisis sentimen & berita...
+2026-04-25 16:41:46.253 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: crisis_group
+2026-04-25 16:41:47.788 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: geopolitical_monitor
+2026-04-25 16:41:50.116 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: world_monitor
+2026-04-25 16:41:50.466 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: detik_finance
+2026-04-25 16:41:50.700 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: bisnis_com
+2026-04-25 16:41:51.011 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: kontan
+2026-04-25 16:41:51.244 | INFO     | engine.sentiment:analyze:115 - 📰 Sentiment: score=35.0 action=SELL news=40 geo_risk=critical
+2026-04-25 16:41:51.244 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>GEOPOLITICAL ALERT: CRITICAL</b>
+━━━━━━━━━━━━━━━━━━━
+⚠️ RISIKO TINGGI: Ketidakstabilan geopolit
+2026-04-25 16:41:51.244 | INFO     | engine.signal_engine:scan_all:201 - 🔍 Scanning 15 saham...
+2026-04-25 16:41:51.244 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBRI.JK (5m, 5d)
+2026-04-25 16:41:51.417 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BBRI.JK: HOLD (score=33.5)
+2026-04-25 16:41:51.417 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBCA.JK (5m, 5d)
+2026-04-25 16:41:51.516 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BBCA.JK: HOLD (score=41.6)
+2026-04-25 16:41:51.516 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TLKM.JK (5m, 5d)
+2026-04-25 16:41:51.608 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ TLKM.JK: HOLD (score=35.8)
+2026-04-25 16:41:51.608 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BMRI.JK (5m, 5d)
+2026-04-25 16:41:51.697 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BMRI.JK: HOLD (score=33.5)
+2026-04-25 16:41:51.697 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ASII.JK (5m, 5d)
+2026-04-25 16:41:51.793 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ASII.JK: HOLD (score=32.2)
+2026-04-25 16:41:51.794 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: GOTO.JK (5m, 5d)
+2026-04-25 16:41:51.887 | INFO     | engine.signal_engine:generate_signal:120 - 🔴 SIGNAL GOTO.JK: SELL @ 52 | Score: 29.0 | 38 lot
+2026-04-25 16:41:51.888 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BRIS.JK (5m, 5d)
+2026-04-25 16:41:51.974 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BRIS.JK: HOLD (score=33.5)
+2026-04-25 16:41:51.975 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EMTK.JK (5m, 5d)
+2026-04-25 16:41:52.061 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ EMTK.JK: HOLD (score=34.4)
+2026-04-25 16:41:52.063 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: PTBA.JK (5m, 5d)
+2026-04-25 16:41:52.151 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ PTBA.JK: HOLD (score=33.5)
+2026-04-25 16:41:52.151 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: INCO.JK (5m, 5d)
+2026-04-25 16:41:52.239 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ INCO.JK: HOLD (score=32.6)
+2026-04-25 16:41:52.239 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ANTM.JK (5m, 5d)
+2026-04-25 16:41:52.330 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ANTM.JK: HOLD (score=35.8)
+2026-04-25 16:41:52.330 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: UNTR.JK (5m, 5d)
+2026-04-25 16:41:52.420 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ UNTR.JK: HOLD (score=35.8)
+2026-04-25 16:41:52.422 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: HMSP.JK (5m, 5d)
+2026-04-25 16:41:52.503 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ HMSP.JK: HOLD (score=36.7)
+2026-04-25 16:41:52.503 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ICBP.JK (5m, 5d)
+2026-04-25 16:41:52.590 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ICBP.JK: HOLD (score=37.1)
+2026-04-25 16:41:52.591 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EXCL.JK (5m, 5d)
+2026-04-25 16:41:52.686 | INFO     | engine.signal_engine:generate_signal:120 - 🔴 SIGNAL EXCL.JK: SELL @ 3,070 | Score: 27.6 | 1 lot
+2026-04-25 16:41:52.686 | INFO     | engine.signal_engine:scan_all:227 - ✅ Scan selesai: 2 sinyal aktif dari 15 saham
+2026-04-25 16:41:52.689 | INFO     | engine.order_executor:_paper_sell:72 - 📋 PAPER SELL: 38 lot GOTO.JK @ 52 | P&L: Rp 0
+2026-04-25 16:41:52.692 | INFO     | engine.risk_manager:record_entry:95 - 📝 Trade recorded: SELL 38 lot GOTO.JK @ 52
+2026-04-25 16:41:52.692 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 💸 <b>ORDER EXECUTED</b> [📋 PAPER]
+━━━━━━━━━━━━━━━━━━━
+📌 Saham  : <b>GOTO.JK</b>
+🔄 Action : <b>SELL</
+2026-04-25 16:41:52.692 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>SINYAL SELL</b> — GOTO.JK
+━━━━━━━━━━━━━━━━━━━
+💰 Entry   : <b>Rp 52</b>
+🛑 Stop Loss : Rp 54
+🎯 Ta
+2026-04-25 16:41:52.694 | INFO     | engine.order_executor:_paper_sell:72 - 📋 PAPER SELL: 1 lot EXCL.JK @ 3,070 | P&L: Rp 0
+2026-04-25 16:41:52.695 | INFO     | engine.risk_manager:record_entry:95 - 📝 Trade recorded: SELL 1 lot EXCL.JK @ 3,070
+2026-04-25 16:41:52.696 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 💸 <b>ORDER EXECUTED</b> [📋 PAPER]
+━━━━━━━━━━━━━━━━━━━
+📌 Saham  : <b>EXCL.JK</b>
+🔄 Action : <b>SELL</
+2026-04-25 16:41:52.696 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>SINYAL SELL</b> — EXCL.JK
+━━━━━━━━━━━━━━━━━━━
+💰 Entry   : <b>Rp 3,070</b>
+🛑 Stop Loss : Rp 3,16
+2026-04-25 16:41:53.854 | INFO     | engine.risk_manager:record_exit:125 - 📉 Trade closed: GOTO.JK PnL=Rp 0 (0.00%)
+2026-04-25 16:41:53.855 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 📉 <b>STOP_LOSS TRIGGERED</b>
+━━━━━━━━━━━━━━━━━━━
+📌 Saham : <b>GOTO.JK</b>
+💵 P&L   : <b>Rp +0</b>
+🕐 2
+2026-04-25 16:41:53.858 | INFO     | engine.risk_manager:record_exit:125 - 📉 Trade closed: EXCL.JK PnL=Rp 0 (0.00%)
+2026-04-25 16:41:53.859 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 📉 <b>STOP_LOSS TRIGGERED</b>
+━━━━━━━━━━━━━━━━━━━
+📌 Saham : <b>EXCL.JK</b>
+💵 P&L   : <b>Rp +0</b>
+🕐 2
+2026-04-25 16:41:53.859 | INFO     | __main__:run_scan:158 - ✅ Scan selesai: 2 sinyal aktif
+2026-04-25 16:46:16.639 | INFO     | __main__:main:193 - 📂 Working dir: D:\PROJEK SCALPING
+2026-04-25 16:46:16.640 | INFO     | __main__:main:194 - 🐍 Python: 3.10.11
+2026-04-25 16:46:16.640 | INFO     | __main__:main:195 - ⚙️  Mode: PAPER
+2026-04-25 16:46:16.642 | INFO     | __main__:main:207 - 🌐 Dashboard: http://localhost:8080
+2026-04-25 16:46:16.642 | INFO     | __main__:main:208 - 📌 Tekan Ctrl+C untuk berhenti
+
+2026-04-25 16:46:18.279 | INFO     | dashboard.server:run_server:289 - 🌐 Dashboard: http://localhost:8080
+2026-04-25 16:46:18.398 | INFO     | __main__:run_trading_engine:49 - 🔧 Inisialisasi engine komponen...
+2026-04-25 16:46:18.402 | WARNING  | engine.telegram_notif:__init__:33 - ⚠️ Telegram enabled tapi token/chat_id kosong di config.yaml
+2026-04-25 16:46:18.402 | INFO     | __main__:run_trading_engine:64 - 📋 Watchlist: 15 saham
+2026-04-25 16:46:18.402 | INFO     | __main__:run_trading_engine:65 - 💰 Modal: Rp 2,000,000
+2026-04-25 16:46:18.402 | INFO     | __main__:run_trading_engine:66 - 🤖 Mode: PAPER
+2026-04-25 16:46:18.402 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🚀 <b>AutoTrader IDX Aktif!</b>
+💰 Modal: Rp 2,000,000
+📋 Watchlist: 15 saham
+🔄 Mode: PAPER
+2026-04-25 16:46:18.494 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 1
+2026-04-25 16:46:20.815 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 2
+2026-04-25 16:46:23.415 | INFO     | __main__:run_scan:75 - 🔍 Mulai scan pasar...
+2026-04-25 16:46:23.415 | INFO     | __main__:run_scan:78 - 📰 Menganalisis sentimen & berita...
+2026-04-25 16:46:23.415 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: crisis_group
+2026-04-25 16:46:24.974 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: geopolitical_monitor
+2026-04-25 16:46:27.203 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: world_monitor
+2026-04-25 16:46:27.525 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: detik_finance
+2026-04-25 16:46:27.779 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: bisnis_com
+2026-04-25 16:46:28.086 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: kontan
+2026-04-25 16:46:43.587 | ERROR    | engine.sentiment:_fetch_gdelt:221 - ❌ GDELT error: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=15)
+2026-04-25 16:46:46.382 | ERROR    | dashboard.server:websocket_endpoint:71 - WS error: local variable '_clients' referenced before assignment
+2026-04-25 16:46:49.717 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 2
+2026-04-25 16:46:58.597 | ERROR    | engine.sentiment:_fetch_gdelt:221 - ❌ GDELT error: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=IHSG+Jakarta+Stock+Exchange&mode=artlist&maxrecords=10&format=json&startdatetime=20260423164643 (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.gdeltproject.org', port=443) at 0x2a3821d6080>, 'Connection to api.gdeltproject.org timed out. (connect timeout=15)'))
+2026-04-25 16:47:13.129 | ERROR    | dashboard.server:websocket_endpoint:71 - WS error: local variable '_clients' referenced before assignment
+2026-04-25 16:47:14.868 | ERROR    | engine.sentiment:_fetch_gdelt:221 - ❌ GDELT error: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=15)
+2026-04-25 16:47:14.868 | INFO     | engine.sentiment:analyze:115 - 📰 Sentiment: score=35.0 action=SELL news=30 geo_risk=critical
+2026-04-25 16:47:14.869 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>GEOPOLITICAL ALERT: CRITICAL</b>
+━━━━━━━━━━━━━━━━━━━
+⚠️ RISIKO TINGGI: Ketidakstabilan geopolit
+2026-04-25 16:47:14.869 | INFO     | engine.signal_engine:scan_all:201 - 🔍 Scanning 16 saham...
+2026-04-25 16:47:14.869 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBRI.JK (5m, 5d)
+2026-04-25 16:47:15.078 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BBRI.JK: HOLD (score=33.5)
+2026-04-25 16:47:15.078 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBCA.JK (5m, 5d)
+2026-04-25 16:47:15.180 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BBCA.JK: HOLD (score=41.6)
+2026-04-25 16:47:15.180 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TLKM.JK (5m, 5d)
+2026-04-25 16:47:15.273 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ TLKM.JK: HOLD (score=35.8)
+2026-04-25 16:47:15.274 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BMRI.JK (5m, 5d)
+2026-04-25 16:47:15.365 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BMRI.JK: HOLD (score=33.5)
+2026-04-25 16:47:15.365 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ASII.JK (5m, 5d)
+2026-04-25 16:47:15.463 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ASII.JK: HOLD (score=32.2)
+2026-04-25 16:47:15.463 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: GOTO.JK (5m, 5d)
+2026-04-25 16:47:15.547 | INFO     | engine.signal_engine:generate_signal:120 - 🔴 SIGNAL GOTO.JK: SELL @ 52 | Score: 29.0 | 38 lot
+2026-04-25 16:47:15.547 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BRIS.JK (5m, 5d)
+2026-04-25 16:47:15.647 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BRIS.JK: HOLD (score=33.5)
+2026-04-25 16:47:15.647 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EMTK.JK (5m, 5d)
+2026-04-25 16:47:15.742 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ EMTK.JK: HOLD (score=34.4)
+2026-04-25 16:47:15.742 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: PTBA.JK (5m, 5d)
+2026-04-25 16:47:15.848 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ PTBA.JK: HOLD (score=33.5)
+2026-04-25 16:47:15.848 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: INCO.JK (5m, 5d)
+2026-04-25 16:47:15.938 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ INCO.JK: HOLD (score=32.6)
+2026-04-25 16:47:15.938 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ANTM.JK (5m, 5d)
+2026-04-25 16:47:16.039 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ANTM.JK: HOLD (score=35.8)
+2026-04-25 16:47:16.039 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: UNTR.JK (5m, 5d)
+2026-04-25 16:47:16.135 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ UNTR.JK: HOLD (score=35.8)
+2026-04-25 16:47:16.135 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: HMSP.JK (5m, 5d)
+2026-04-25 16:47:16.233 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ HMSP.JK: HOLD (score=36.7)
+2026-04-25 16:47:16.233 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ICBP.JK (5m, 5d)
+2026-04-25 16:47:16.315 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ICBP.JK: HOLD (score=37.1)
+2026-04-25 16:47:16.315 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EXCL.JK (5m, 5d)
+2026-04-25 16:47:16.405 | INFO     | engine.signal_engine:generate_signal:120 - 🔴 SIGNAL EXCL.JK: SELL @ 3,070 | Score: 27.6 | 1 lot
+2026-04-25 16:47:16.405 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BUMI.JK (5m, 5d)
+2026-04-25 16:47:16.451 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 2
+2026-04-25 16:47:16.514 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BUMI.JK: HOLD (score=37.1)
+2026-04-25 16:47:16.515 | INFO     | engine.signal_engine:scan_all:227 - ✅ Scan selesai: 2 sinyal aktif dari 16 saham
+2026-04-25 16:47:16.515 | INFO     | engine.order_executor:_paper_sell:72 - 📋 PAPER SELL: 38 lot GOTO.JK @ 52 | P&L: Rp 0
+2026-04-25 16:47:16.518 | INFO     | engine.risk_manager:record_entry:95 - 📝 Trade recorded: SELL 38 lot GOTO.JK @ 52
+2026-04-25 16:47:16.519 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 💸 <b>ORDER EXECUTED</b> [📋 PAPER]
+━━━━━━━━━━━━━━━━━━━
+📌 Saham  : <b>GOTO.JK</b>
+🔄 Action : <b>SELL</
+2026-04-25 16:47:16.519 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>SINYAL SELL</b> — GOTO.JK
+━━━━━━━━━━━━━━━━━━━
+💰 Entry   : <b>Rp 52</b>
+🛑 Stop Loss : Rp 54
+🎯 Ta
+2026-04-25 16:47:16.521 | INFO     | engine.order_executor:_paper_sell:72 - 📋 PAPER SELL: 1 lot EXCL.JK @ 3,070 | P&L: Rp 0
+2026-04-25 16:47:16.523 | INFO     | engine.risk_manager:record_entry:95 - 📝 Trade recorded: SELL 1 lot EXCL.JK @ 3,070
+2026-04-25 16:47:16.524 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 💸 <b>ORDER EXECUTED</b> [📋 PAPER]
+━━━━━━━━━━━━━━━━━━━
+📌 Saham  : <b>EXCL.JK</b>
+🔄 Action : <b>SELL</
+2026-04-25 16:47:16.524 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>SINYAL SELL</b> — EXCL.JK
+━━━━━━━━━━━━━━━━━━━
+💰 Entry   : <b>Rp 3,070</b>
+🛑 Stop Loss : Rp 3,16
+2026-04-25 16:47:18.142 | INFO     | engine.risk_manager:record_exit:125 - 📉 Trade closed: GOTO.JK PnL=Rp 0 (0.00%)
+2026-04-25 16:47:18.142 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 📉 <b>STOP_LOSS TRIGGERED</b>
+━━━━━━━━━━━━━━━━━━━
+📌 Saham : <b>GOTO.JK</b>
+💵 P&L   : <b>Rp +0</b>
+🕐 2
+2026-04-25 16:47:18.145 | INFO     | engine.risk_manager:record_exit:125 - 📉 Trade closed: EXCL.JK PnL=Rp 0 (0.00%)
+2026-04-25 16:47:18.146 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 📉 <b>STOP_LOSS TRIGGERED</b>
+━━━━━━━━━━━━━━━━━━━
+📌 Saham : <b>EXCL.JK</b>
+💵 P&L   : <b>Rp +0</b>
+🕐 2
+2026-04-25 16:47:18.146 | INFO     | __main__:run_scan:158 - ✅ Scan selesai: 2 sinyal aktif
+2026-04-25 16:50:50.547 | ERROR    | dashboard.server:websocket_endpoint:71 - WS error: local variable '_clients' referenced before assignment
+2026-04-25 16:50:53.875 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 2
+2026-04-25 16:51:28.316 | INFO     | __main__:run_scan:75 - 🔍 Mulai scan pasar...
+2026-04-25 16:51:28.316 | INFO     | __main__:run_scan:78 - 📰 Menganalisis sentimen & berita...
+2026-04-25 16:51:28.316 | INFO     | engine.sentiment:analyze:115 - 📰 Sentiment: score=35.0 action=SELL news=30 geo_risk=critical
+2026-04-25 16:51:28.316 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>GEOPOLITICAL ALERT: CRITICAL</b>
+━━━━━━━━━━━━━━━━━━━
+⚠️ RISIKO TINGGI: Ketidakstabilan geopolit
+2026-04-25 16:51:28.316 | INFO     | engine.signal_engine:scan_all:201 - 🔍 Scanning 17 saham...
+2026-04-25 16:51:28.316 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBRI.JK (5m, 5d)
+2026-04-25 16:51:28.490 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BBRI.JK: HOLD (score=33.5)
+2026-04-25 16:51:28.491 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBCA.JK (5m, 5d)
+2026-04-25 16:51:28.591 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BBCA.JK: HOLD (score=41.6)
+2026-04-25 16:51:28.591 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TLKM.JK (5m, 5d)
+2026-04-25 16:51:28.698 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ TLKM.JK: HOLD (score=35.8)
+2026-04-25 16:51:28.698 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BMRI.JK (5m, 5d)
+2026-04-25 16:51:28.784 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BMRI.JK: HOLD (score=33.5)
+2026-04-25 16:51:28.784 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ASII.JK (5m, 5d)
+2026-04-25 16:51:28.869 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ASII.JK: HOLD (score=32.2)
+2026-04-25 16:51:28.870 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: GOTO.JK (5m, 5d)
+2026-04-25 16:51:28.955 | INFO     | engine.signal_engine:generate_signal:120 - 🔴 SIGNAL GOTO.JK: SELL @ 52 | Score: 29.0 | 38 lot
+2026-04-25 16:51:28.957 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BRIS.JK (5m, 5d)
+2026-04-25 16:51:29.049 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BRIS.JK: HOLD (score=33.5)
+2026-04-25 16:51:29.049 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EMTK.JK (5m, 5d)
+2026-04-25 16:51:29.162 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ EMTK.JK: HOLD (score=34.4)
+2026-04-25 16:51:29.162 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: PTBA.JK (5m, 5d)
+2026-04-25 16:51:29.257 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ PTBA.JK: HOLD (score=33.5)
+2026-04-25 16:51:29.258 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: INCO.JK (5m, 5d)
+2026-04-25 16:51:29.342 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ INCO.JK: HOLD (score=32.6)
+2026-04-25 16:51:29.342 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ANTM.JK (5m, 5d)
+2026-04-25 16:51:29.424 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ANTM.JK: HOLD (score=35.8)
+2026-04-25 16:51:29.424 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: UNTR.JK (5m, 5d)
+2026-04-25 16:51:29.510 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ UNTR.JK: HOLD (score=35.8)
+2026-04-25 16:51:29.510 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: HMSP.JK (5m, 5d)
+2026-04-25 16:51:29.625 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ HMSP.JK: HOLD (score=36.7)
+2026-04-25 16:51:29.626 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ICBP.JK (5m, 5d)
+2026-04-25 16:51:29.725 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ICBP.JK: HOLD (score=37.1)
+2026-04-25 16:51:29.726 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EXCL.JK (5m, 5d)
+2026-04-25 16:51:29.808 | INFO     | engine.signal_engine:generate_signal:120 - 🔴 SIGNAL EXCL.JK: SELL @ 3,070 | Score: 27.6 | 1 lot
+2026-04-25 16:51:29.808 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BUMI.JK (5m, 5d)
+2026-04-25 16:51:29.899 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BUMI.JK: HOLD (score=37.1)
+2026-04-25 16:51:29.899 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ATLA.JK (5m, 5d)
+2026-04-25 16:51:29.989 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ATLA.JK: HOLD (score=31.2)
+2026-04-25 16:51:29.989 | INFO     | engine.signal_engine:scan_all:227 - ✅ Scan selesai: 2 sinyal aktif dari 17 saham
+2026-04-25 16:51:29.991 | INFO     | engine.order_executor:_paper_sell:72 - 📋 PAPER SELL: 38 lot GOTO.JK @ 52 | P&L: Rp 0
+2026-04-25 16:51:29.993 | INFO     | engine.risk_manager:record_entry:95 - 📝 Trade recorded: SELL 38 lot GOTO.JK @ 52
+2026-04-25 16:51:29.993 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 💸 <b>ORDER EXECUTED</b> [📋 PAPER]
+━━━━━━━━━━━━━━━━━━━
+📌 Saham  : <b>GOTO.JK</b>
+🔄 Action : <b>SELL</
+2026-04-25 16:51:29.993 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>SINYAL SELL</b> — GOTO.JK
+━━━━━━━━━━━━━━━━━━━
+💰 Entry   : <b>Rp 52</b>
+🛑 Stop Loss : Rp 54
+🎯 Ta
+2026-04-25 16:51:29.994 | INFO     | engine.order_executor:_paper_sell:72 - 📋 PAPER SELL: 1 lot EXCL.JK @ 3,070 | P&L: Rp 0
+2026-04-25 16:51:29.996 | INFO     | engine.risk_manager:record_entry:95 - 📝 Trade recorded: SELL 1 lot EXCL.JK @ 3,070
+2026-04-25 16:51:29.996 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 💸 <b>ORDER EXECUTED</b> [📋 PAPER]
+━━━━━━━━━━━━━━━━━━━
+📌 Saham  : <b>EXCL.JK</b>
+🔄 Action : <b>SELL</
+2026-04-25 16:51:29.997 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>SINYAL SELL</b> — EXCL.JK
+━━━━━━━━━━━━━━━━━━━
+💰 Entry   : <b>Rp 3,070</b>
+🛑 Stop Loss : Rp 3,16
+2026-04-25 16:51:31.299 | INFO     | engine.risk_manager:record_exit:125 - 📉 Trade closed: GOTO.JK PnL=Rp 0 (0.00%)
+2026-04-25 16:51:31.299 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 📉 <b>STOP_LOSS TRIGGERED</b>
+━━━━━━━━━━━━━━━━━━━
+📌 Saham : <b>GOTO.JK</b>
+💵 P&L   : <b>Rp +0</b>
+🕐 2
+2026-04-25 16:51:31.301 | INFO     | engine.risk_manager:record_exit:125 - 📉 Trade closed: EXCL.JK PnL=Rp 0 (0.00%)
+2026-04-25 16:51:31.301 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 📉 <b>STOP_LOSS TRIGGERED</b>
+━━━━━━━━━━━━━━━━━━━
+📌 Saham : <b>EXCL.JK</b>
+💵 P&L   : <b>Rp +0</b>
+🕐 2
+2026-04-25 16:51:31.301 | INFO     | __main__:run_scan:158 - ✅ Scan selesai: 2 sinyal aktif
+2026-04-25 16:52:53.789 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 1
+2026-04-25 16:52:54.372 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 2
+2026-04-25 16:53:04.375 | ERROR    | dashboard.server:websocket_endpoint:71 - WS error: local variable '_clients' referenced before assignment
+2026-04-25 16:53:07.707 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 2
+2026-04-25 16:53:08.825 | ERROR    | dashboard.server:websocket_endpoint:71 - WS error: local variable '_clients' referenced before assignment
+2026-04-25 16:53:12.156 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 2
+2026-04-25 16:56:31.550 | INFO     | __main__:run_scan:75 - 🔍 Mulai scan pasar...
+2026-04-25 16:56:31.551 | INFO     | __main__:run_scan:78 - 📰 Menganalisis sentimen & berita...
+2026-04-25 16:56:31.552 | INFO     | engine.sentiment:analyze:115 - 📰 Sentiment: score=35.0 action=SELL news=30 geo_risk=critical
+2026-04-25 16:56:31.552 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>GEOPOLITICAL ALERT: CRITICAL</b>
+━━━━━━━━━━━━━━━━━━━
+⚠️ RISIKO TINGGI: Ketidakstabilan geopolit
+2026-04-25 16:56:31.552 | INFO     | engine.signal_engine:scan_all:201 - 🔍 Scanning 17 saham...
+2026-04-25 16:56:31.552 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBRI.JK (5m, 5d)
+2026-04-25 16:56:31.770 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BBRI.JK: HOLD (score=33.5)
+2026-04-25 16:56:31.770 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBCA.JK (5m, 5d)
+2026-04-25 16:56:31.881 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BBCA.JK: HOLD (score=41.6)
+2026-04-25 16:56:31.882 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TLKM.JK (5m, 5d)
+2026-04-25 16:56:31.984 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ TLKM.JK: HOLD (score=35.8)
+2026-04-25 16:56:31.985 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BMRI.JK (5m, 5d)
+2026-04-25 16:56:32.086 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BMRI.JK: HOLD (score=33.5)
+2026-04-25 16:56:32.087 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ASII.JK (5m, 5d)
+2026-04-25 16:56:32.194 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ASII.JK: HOLD (score=32.2)
+2026-04-25 16:56:32.195 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: GOTO.JK (5m, 5d)
+2026-04-25 16:56:32.299 | INFO     | engine.signal_engine:generate_signal:120 - 🔴 SIGNAL GOTO.JK: SELL @ 52 | Score: 29.0 | 38 lot
+2026-04-25 16:56:32.299 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BRIS.JK (5m, 5d)
+2026-04-25 16:56:32.396 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BRIS.JK: HOLD (score=33.5)
+2026-04-25 16:56:32.396 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EMTK.JK (5m, 5d)
+2026-04-25 16:56:32.495 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ EMTK.JK: HOLD (score=34.4)
+2026-04-25 16:56:32.495 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: PTBA.JK (5m, 5d)
+2026-04-25 16:56:32.587 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ PTBA.JK: HOLD (score=33.5)
+2026-04-25 16:56:32.587 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: INCO.JK (5m, 5d)
+2026-04-25 16:56:32.680 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ INCO.JK: HOLD (score=32.6)
+2026-04-25 16:56:32.681 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ANTM.JK (5m, 5d)
+2026-04-25 16:56:32.793 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ANTM.JK: HOLD (score=35.8)
+2026-04-25 16:56:32.794 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: UNTR.JK (5m, 5d)
+2026-04-25 16:56:32.903 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ UNTR.JK: HOLD (score=35.8)
+2026-04-25 16:56:32.903 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: HMSP.JK (5m, 5d)
+2026-04-25 16:56:33.011 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ HMSP.JK: HOLD (score=36.7)
+2026-04-25 16:56:33.011 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ICBP.JK (5m, 5d)
+2026-04-25 16:56:33.116 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ICBP.JK: HOLD (score=37.1)
+2026-04-25 16:56:33.116 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EXCL.JK (5m, 5d)
+2026-04-25 16:56:33.213 | INFO     | engine.signal_engine:generate_signal:120 - 🔴 SIGNAL EXCL.JK: SELL @ 3,070 | Score: 27.6 | 1 lot
+2026-04-25 16:56:33.213 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BUMI.JK (5m, 5d)
+2026-04-25 16:56:33.305 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BUMI.JK: HOLD (score=37.1)
+2026-04-25 16:56:33.306 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ATLA.JK (5m, 5d)
+2026-04-25 16:56:33.400 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ATLA.JK: HOLD (score=31.2)
+2026-04-25 16:56:33.400 | INFO     | engine.signal_engine:scan_all:227 - ✅ Scan selesai: 2 sinyal aktif dari 17 saham
+2026-04-25 16:56:33.404 | INFO     | engine.order_executor:_paper_sell:72 - 📋 PAPER SELL: 38 lot GOTO.JK @ 52 | P&L: Rp 0
+2026-04-25 16:56:33.407 | INFO     | engine.risk_manager:record_entry:95 - 📝 Trade recorded: SELL 38 lot GOTO.JK @ 52
+2026-04-25 16:56:33.408 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 💸 <b>ORDER EXECUTED</b> [📋 PAPER]
+━━━━━━━━━━━━━━━━━━━
+📌 Saham  : <b>GOTO.JK</b>
+🔄 Action : <b>SELL</
+2026-04-25 16:56:33.408 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>SINYAL SELL</b> — GOTO.JK
+━━━━━━━━━━━━━━━━━━━
+💰 Entry   : <b>Rp 52</b>
+🛑 Stop Loss : Rp 54
+🎯 Ta
+2026-04-25 16:56:33.410 | INFO     | engine.order_executor:_paper_sell:72 - 📋 PAPER SELL: 1 lot EXCL.JK @ 3,070 | P&L: Rp 0
+2026-04-25 16:56:33.414 | INFO     | engine.risk_manager:record_entry:95 - 📝 Trade recorded: SELL 1 lot EXCL.JK @ 3,070
+2026-04-25 16:56:33.414 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 💸 <b>ORDER EXECUTED</b> [📋 PAPER]
+━━━━━━━━━━━━━━━━━━━
+📌 Saham  : <b>EXCL.JK</b>
+🔄 Action : <b>SELL</
+2026-04-25 16:56:33.414 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>SINYAL SELL</b> — EXCL.JK
+━━━━━━━━━━━━━━━━━━━
+💰 Entry   : <b>Rp 3,070</b>
+🛑 Stop Loss : Rp 3,16
+2026-04-25 16:56:34.897 | INFO     | engine.risk_manager:record_exit:125 - 📉 Trade closed: GOTO.JK PnL=Rp 0 (0.00%)
+2026-04-25 16:56:34.897 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 📉 <b>STOP_LOSS TRIGGERED</b>
+━━━━━━━━━━━━━━━━━━━
+📌 Saham : <b>GOTO.JK</b>
+💵 P&L   : <b>Rp +0</b>
+🕐 2
+2026-04-25 16:56:34.901 | INFO     | engine.risk_manager:record_exit:125 - 📉 Trade closed: EXCL.JK PnL=Rp 0 (0.00%)
+2026-04-25 16:56:34.902 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 📉 <b>STOP_LOSS TRIGGERED</b>
+━━━━━━━━━━━━━━━━━━━
+📌 Saham : <b>EXCL.JK</b>
+💵 P&L   : <b>Rp +0</b>
+🕐 2
+2026-04-25 16:56:34.902 | INFO     | __main__:run_scan:158 - ✅ Scan selesai: 2 sinyal aktif
+2026-04-25 17:01:35.136 | INFO     | __main__:run_scan:75 - 🔍 Mulai scan pasar...
+2026-04-25 17:01:35.136 | INFO     | __main__:run_scan:78 - 📰 Menganalisis sentimen & berita...
+2026-04-25 17:01:35.136 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: crisis_group
+2026-04-25 17:01:36.298 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: geopolitical_monitor
+2026-04-25 17:01:38.489 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: world_monitor
+2026-04-25 17:01:38.860 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: detik_finance
+2026-04-25 17:01:39.095 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: bisnis_com
+2026-04-25 17:01:39.366 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: kontan
+2026-04-25 17:01:39.602 | INFO     | engine.sentiment:analyze:115 - 📰 Sentiment: score=35.0 action=SELL news=30 geo_risk=critical
+2026-04-25 17:01:39.603 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>GEOPOLITICAL ALERT: CRITICAL</b>
+━━━━━━━━━━━━━━━━━━━
+⚠️ RISIKO TINGGI: Ketidakstabilan geopolit
+2026-04-25 17:01:39.603 | INFO     | engine.signal_engine:scan_all:201 - 🔍 Scanning 17 saham...
+2026-04-25 17:01:39.603 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBRI.JK (5m, 5d)
+2026-04-25 17:01:39.772 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BBRI.JK: HOLD (score=33.5)
+2026-04-25 17:01:39.772 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBCA.JK (5m, 5d)
+2026-04-25 17:01:39.868 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BBCA.JK: HOLD (score=41.6)
+2026-04-25 17:01:39.868 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TLKM.JK (5m, 5d)
+2026-04-25 17:01:39.975 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ TLKM.JK: HOLD (score=35.8)
+2026-04-25 17:01:39.975 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BMRI.JK (5m, 5d)
+2026-04-25 17:01:40.073 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BMRI.JK: HOLD (score=33.5)
+2026-04-25 17:01:40.073 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ASII.JK (5m, 5d)
+2026-04-25 17:01:40.162 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ASII.JK: HOLD (score=32.2)
+2026-04-25 17:01:40.163 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: GOTO.JK (5m, 5d)
+2026-04-25 17:01:40.267 | INFO     | engine.signal_engine:generate_signal:120 - 🔴 SIGNAL GOTO.JK: SELL @ 52 | Score: 29.0 | 38 lot
+2026-04-25 17:01:40.267 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BRIS.JK (5m, 5d)
+2026-04-25 17:01:40.361 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BRIS.JK: HOLD (score=33.5)
+2026-04-25 17:01:40.362 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EMTK.JK (5m, 5d)
+2026-04-25 17:01:40.452 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ EMTK.JK: HOLD (score=34.4)
+2026-04-25 17:01:40.452 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: PTBA.JK (5m, 5d)
+2026-04-25 17:01:40.542 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ PTBA.JK: HOLD (score=33.5)
+2026-04-25 17:01:40.543 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: INCO.JK (5m, 5d)
+2026-04-25 17:01:40.629 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ INCO.JK: HOLD (score=32.6)
+2026-04-25 17:01:40.629 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ANTM.JK (5m, 5d)
+2026-04-25 17:01:40.718 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ANTM.JK: HOLD (score=35.8)
+2026-04-25 17:01:40.718 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: UNTR.JK (5m, 5d)
+2026-04-25 17:01:40.802 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ UNTR.JK: HOLD (score=35.8)
+2026-04-25 17:01:40.802 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: HMSP.JK (5m, 5d)
+2026-04-25 17:01:40.894 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ HMSP.JK: HOLD (score=36.7)
+2026-04-25 17:01:40.894 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ICBP.JK (5m, 5d)
+2026-04-25 17:01:41.050 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ICBP.JK: HOLD (score=37.1)
+2026-04-25 17:01:41.050 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EXCL.JK (5m, 5d)
+2026-04-25 17:01:41.134 | INFO     | engine.signal_engine:generate_signal:120 - 🔴 SIGNAL EXCL.JK: SELL @ 3,070 | Score: 27.6 | 1 lot
+2026-04-25 17:01:41.134 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BUMI.JK (5m, 5d)
+2026-04-25 17:01:41.218 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ BUMI.JK: HOLD (score=37.1)
+2026-04-25 17:01:41.219 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ATLA.JK (5m, 5d)
+2026-04-25 17:01:41.315 | INFO     | engine.signal_engine:generate_signal:101 - ⚪ ATLA.JK: HOLD (score=31.2)
+2026-04-25 17:01:41.315 | INFO     | engine.signal_engine:scan_all:227 - ✅ Scan selesai: 2 sinyal aktif dari 17 saham
+2026-04-25 17:01:41.317 | INFO     | engine.order_executor:_paper_sell:72 - 📋 PAPER SELL: 38 lot GOTO.JK @ 52 | P&L: Rp 0
+2026-04-25 17:01:41.319 | INFO     | engine.risk_manager:record_entry:95 - 📝 Trade recorded: SELL 38 lot GOTO.JK @ 52
+2026-04-25 17:01:41.319 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 💸 <b>ORDER EXECUTED</b> [📋 PAPER]
+━━━━━━━━━━━━━━━━━━━
+📌 Saham  : <b>GOTO.JK</b>
+🔄 Action : <b>SELL</
+2026-04-25 17:01:41.320 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>SINYAL SELL</b> — GOTO.JK
+━━━━━━━━━━━━━━━━━━━
+💰 Entry   : <b>Rp 52</b>
+🛑 Stop Loss : Rp 54
+🎯 Ta
+2026-04-25 17:01:41.321 | INFO     | engine.order_executor:_paper_sell:72 - 📋 PAPER SELL: 1 lot EXCL.JK @ 3,070 | P&L: Rp 0
+2026-04-25 17:01:41.323 | INFO     | engine.risk_manager:record_entry:95 - 📝 Trade recorded: SELL 1 lot EXCL.JK @ 3,070
+2026-04-25 17:01:41.324 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 💸 <b>ORDER EXECUTED</b> [📋 PAPER]
+━━━━━━━━━━━━━━━━━━━
+📌 Saham  : <b>EXCL.JK</b>
+🔄 Action : <b>SELL</
+2026-04-25 17:01:41.324 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>SINYAL SELL</b> — EXCL.JK
+━━━━━━━━━━━━━━━━━━━
+💰 Entry   : <b>Rp 3,070</b>
+🛑 Stop Loss : Rp 3,16
+2026-04-25 17:01:42.596 | INFO     | engine.risk_manager:record_exit:125 - 📉 Trade closed: GOTO.JK PnL=Rp 0 (0.00%)
+2026-04-25 17:01:42.596 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 📉 <b>STOP_LOSS TRIGGERED</b>
+━━━━━━━━━━━━━━━━━━━
+📌 Saham : <b>GOTO.JK</b>
+💵 P&L   : <b>Rp +0</b>
+🕐 2
+2026-04-25 17:01:42.599 | INFO     | engine.risk_manager:record_exit:125 - 📉 Trade closed: EXCL.JK PnL=Rp 0 (0.00%)
+2026-04-25 17:01:42.599 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 📉 <b>STOP_LOSS TRIGGERED</b>
+━━━━━━━━━━━━━━━━━━━
+📌 Saham : <b>EXCL.JK</b>
+💵 P&L   : <b>Rp +0</b>
+🕐 2
+2026-04-25 17:01:42.599 | INFO     | __main__:run_scan:158 - ✅ Scan selesai: 2 sinyal aktif
+2026-04-25 17:07:19.490 | INFO     | __main__:main:193 - 📂 Working dir: D:\PROJEK SCALPING
+2026-04-25 17:07:19.492 | INFO     | __main__:main:194 - 🐍 Python: 3.10.11
+2026-04-25 17:07:19.492 | INFO     | __main__:main:195 - ⚙️  Mode: PAPER
+2026-04-25 17:07:19.493 | INFO     | __main__:main:207 - 🌐 Dashboard: http://localhost:8080
+2026-04-25 17:07:19.494 | INFO     | __main__:main:208 - 📌 Tekan Ctrl+C untuk berhenti
+
+2026-04-25 17:07:21.016 | INFO     | dashboard.server:run_server:289 - 🌐 Dashboard: http://localhost:8080
+2026-04-25 17:07:21.132 | INFO     | __main__:run_trading_engine:49 - 🔧 Inisialisasi engine komponen...
+2026-04-25 17:07:21.135 | WARNING  | engine.telegram_notif:__init__:33 - ⚠️ Telegram enabled tapi token/chat_id kosong di config.yaml
+2026-04-25 17:07:21.136 | INFO     | __main__:run_trading_engine:64 - 📋 Watchlist: 15 saham
+2026-04-25 17:07:21.136 | INFO     | __main__:run_trading_engine:65 - 💰 Modal: Rp 2,000,000
+2026-04-25 17:07:21.136 | INFO     | __main__:run_trading_engine:66 - 🤖 Mode: PAPER
+2026-04-25 17:07:21.136 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🚀 <b>AutoTrader IDX Aktif!</b>
+💰 Modal: Rp 2,000,000
+📋 Watchlist: 15 saham
+🔄 Mode: PAPER
+2026-04-25 17:07:21.430 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 1
+2026-04-25 17:07:23.444 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 2
+2026-04-25 17:07:24.105 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 3
+2026-04-25 17:07:26.142 | INFO     | __main__:run_scan:75 - 🔍 Mulai scan pasar...
+2026-04-25 17:07:26.142 | INFO     | __main__:run_scan:78 - 📰 Menganalisis sentimen & berita...
+2026-04-25 17:07:26.142 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: crisis_group
+2026-04-25 17:07:26.909 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 2
+2026-04-25 17:07:27.735 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: geopolitical_monitor
+2026-04-25 17:07:29.898 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: world_monitor
+2026-04-25 17:07:30.244 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: detik_finance
+2026-04-25 17:07:30.494 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: bisnis_com
+2026-04-25 17:07:30.793 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: kontan
+2026-04-25 17:07:45.145 | ERROR    | dashboard.server:websocket_endpoint:71 - WS error: local variable '_clients' referenced before assignment
+2026-04-25 17:07:46.308 | ERROR    | engine.sentiment:_fetch_gdelt:221 - ❌ GDELT error: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=15)
+2026-04-25 17:07:48.654 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 2
+2026-04-25 17:07:48.659 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 3
+2026-04-25 17:08:04.602 | ERROR    | engine.sentiment:_fetch_gdelt:221 - ❌ GDELT error: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=15)
+2026-04-25 17:08:19.861 | ERROR    | engine.sentiment:_fetch_gdelt:221 - ❌ GDELT error: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=15)
+2026-04-25 17:08:19.862 | INFO     | engine.sentiment:analyze:115 - 📰 Sentiment: score=35.0 action=SELL news=30 geo_risk=critical
+2026-04-25 17:08:19.862 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>GEOPOLITICAL ALERT: CRITICAL</b>
+━━━━━━━━━━━━━━━━━━━
+⚠️ RISIKO TINGGI: Ketidakstabilan geopolit
+2026-04-25 17:08:19.862 | INFO     | engine.signal_engine:scan_all:197 - 🔍 Scanning 15 saham...
+2026-04-25 17:08:19.862 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBRI.JK (5m, 5d)
+2026-04-25 17:08:20.091 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 17:08:20.092 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBCA.JK (5m, 5d)
+2026-04-25 17:08:20.210 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBCA.JK: Diabaikan, score=41.6 (Mencari sinyal BUY saja)
+2026-04-25 17:08:20.210 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TLKM.JK (5m, 5d)
+2026-04-25 17:08:20.338 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ TLKM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 17:08:20.338 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BMRI.JK (5m, 5d)
+2026-04-25 17:08:20.461 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BMRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 17:08:20.462 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ASII.JK (5m, 5d)
+2026-04-25 17:08:20.589 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ASII.JK: Diabaikan, score=32.2 (Mencari sinyal BUY saja)
+2026-04-25 17:08:20.589 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: GOTO.JK (5m, 5d)
+2026-04-25 17:08:20.699 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ GOTO.JK: Diabaikan, score=29.0 (Mencari sinyal BUY saja)
+2026-04-25 17:08:20.700 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BRIS.JK (5m, 5d)
+2026-04-25 17:08:20.810 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BRIS.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 17:08:20.810 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EMTK.JK (5m, 5d)
+2026-04-25 17:08:20.921 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EMTK.JK: Diabaikan, score=34.4 (Mencari sinyal BUY saja)
+2026-04-25 17:08:20.922 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: PTBA.JK (5m, 5d)
+2026-04-25 17:08:21.039 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ PTBA.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 17:08:21.039 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: INCO.JK (5m, 5d)
+2026-04-25 17:08:21.162 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ INCO.JK: Diabaikan, score=32.6 (Mencari sinyal BUY saja)
+2026-04-25 17:08:21.163 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ANTM.JK (5m, 5d)
+2026-04-25 17:08:21.278 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ANTM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 17:08:21.278 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: UNTR.JK (5m, 5d)
+2026-04-25 17:08:21.396 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ UNTR.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 17:08:21.396 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: HMSP.JK (5m, 5d)
+2026-04-25 17:08:21.503 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ HMSP.JK: Diabaikan, score=36.7 (Mencari sinyal BUY saja)
+2026-04-25 17:08:21.504 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ICBP.JK (5m, 5d)
+2026-04-25 17:08:21.618 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ICBP.JK: Diabaikan, score=37.1 (Mencari sinyal BUY saja)
+2026-04-25 17:08:21.619 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EXCL.JK (5m, 5d)
+2026-04-25 17:08:21.738 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EXCL.JK: Diabaikan, score=27.6 (Mencari sinyal BUY saja)
+2026-04-25 17:08:21.738 | INFO     | engine.signal_engine:scan_all:223 - ✅ Scan selesai: 0 sinyal aktif dari 15 saham
+2026-04-25 17:08:23.100 | INFO     | __main__:run_scan:158 - ✅ Scan selesai: 0 sinyal aktif
+2026-04-25 17:11:30.639 | ERROR    | dashboard.server:websocket_endpoint:71 - WS error: local variable '_clients' referenced before assignment
+2026-04-25 17:11:33.977 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 3
+2026-04-25 17:12:23.337 | INFO     | __main__:run_scan:75 - 🔍 Mulai scan pasar...
+2026-04-25 17:12:23.338 | INFO     | __main__:run_scan:78 - 📰 Menganalisis sentimen & berita...
+2026-04-25 17:12:23.338 | INFO     | engine.sentiment:analyze:115 - 📰 Sentiment: score=35.0 action=SELL news=30 geo_risk=critical
+2026-04-25 17:12:23.338 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>GEOPOLITICAL ALERT: CRITICAL</b>
+━━━━━━━━━━━━━━━━━━━
+⚠️ RISIKO TINGGI: Ketidakstabilan geopolit
+2026-04-25 17:12:23.339 | INFO     | engine.signal_engine:scan_all:197 - 🔍 Scanning 15 saham...
+2026-04-25 17:12:23.339 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBRI.JK (5m, 5d)
+2026-04-25 17:12:23.567 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 17:12:23.568 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBCA.JK (5m, 5d)
+2026-04-25 17:12:23.682 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBCA.JK: Diabaikan, score=41.6 (Mencari sinyal BUY saja)
+2026-04-25 17:12:23.682 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TLKM.JK (5m, 5d)
+2026-04-25 17:12:23.839 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ TLKM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 17:12:23.840 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BMRI.JK (5m, 5d)
+2026-04-25 17:12:24.254 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BMRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 17:12:24.263 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ASII.JK (5m, 5d)
+2026-04-25 17:12:24.410 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ASII.JK: Diabaikan, score=32.2 (Mencari sinyal BUY saja)
+2026-04-25 17:12:24.411 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: GOTO.JK (5m, 5d)
+2026-04-25 17:12:24.537 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ GOTO.JK: Diabaikan, score=29.0 (Mencari sinyal BUY saja)
+2026-04-25 17:12:24.537 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BRIS.JK (5m, 5d)
+2026-04-25 17:12:24.654 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BRIS.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 17:12:24.654 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EMTK.JK (5m, 5d)
+2026-04-25 17:12:24.793 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EMTK.JK: Diabaikan, score=34.4 (Mencari sinyal BUY saja)
+2026-04-25 17:12:24.794 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: PTBA.JK (5m, 5d)
+2026-04-25 17:12:24.913 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ PTBA.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 17:12:24.914 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: INCO.JK (5m, 5d)
+2026-04-25 17:12:25.034 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ INCO.JK: Diabaikan, score=32.6 (Mencari sinyal BUY saja)
+2026-04-25 17:12:25.034 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ANTM.JK (5m, 5d)
+2026-04-25 17:12:25.146 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ANTM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 17:12:25.146 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: UNTR.JK (5m, 5d)
+2026-04-25 17:12:25.254 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ UNTR.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 17:12:25.254 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: HMSP.JK (5m, 5d)
+2026-04-25 17:12:25.366 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ HMSP.JK: Diabaikan, score=36.7 (Mencari sinyal BUY saja)
+2026-04-25 17:12:25.367 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ICBP.JK (5m, 5d)
+2026-04-25 17:12:25.481 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ICBP.JK: Diabaikan, score=37.1 (Mencari sinyal BUY saja)
+2026-04-25 17:12:25.482 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EXCL.JK (5m, 5d)
+2026-04-25 17:12:25.596 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EXCL.JK: Diabaikan, score=27.6 (Mencari sinyal BUY saja)
+2026-04-25 17:12:25.596 | INFO     | engine.signal_engine:scan_all:223 - ✅ Scan selesai: 0 sinyal aktif dari 15 saham
+2026-04-25 17:12:26.970 | INFO     | __main__:run_scan:158 - ✅ Scan selesai: 0 sinyal aktif
+2026-04-25 17:13:06.358 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 2
+2026-04-25 17:13:07.977 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 3
+2026-04-25 17:13:07.992 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 2
+2026-04-25 17:13:11.431 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 3
+2026-04-25 17:13:41.350 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 2
+2026-04-25 17:13:41.371 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 1
+2026-04-25 17:13:41.372 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 0
+2026-04-25 17:32:02.527 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 1
+2026-04-25 17:32:03.073 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 2
+2026-04-25 17:32:03.106 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 3
+2026-04-25 17:32:08.799 | INFO     | __main__:run_scan:75 - 🔍 Mulai scan pasar...
+2026-04-25 17:32:08.800 | INFO     | __main__:run_scan:78 - 📰 Menganalisis sentimen & berita...
+2026-04-25 17:32:08.800 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: crisis_group
+2026-04-25 17:32:08.836 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: geopolitical_monitor
+2026-04-25 17:32:08.868 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: world_monitor
+2026-04-25 17:32:08.896 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: detik_finance
+2026-04-25 17:32:08.923 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: bisnis_com
+2026-04-25 17:32:08.954 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: kontan
+2026-04-25 17:32:08.980 | WARNING  | engine.sentiment:analyze:83 - ⚠️ No news fetched, using neutral sentiment
+2026-04-25 17:32:08.981 | INFO     | engine.signal_engine:scan_all:197 - 🔍 Scanning 15 saham...
+2026-04-25 17:32:08.981 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBRI.JK (5m, 5d)
+2026-04-25 17:32:08.988 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for BBRI.JK
+2026-04-25 17:32:08.989 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBCA.JK (5m, 5d)
+2026-04-25 17:32:09.007 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for BBCA.JK
+2026-04-25 17:32:09.007 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TLKM.JK (5m, 5d)
+2026-04-25 17:32:09.013 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for TLKM.JK
+2026-04-25 17:32:09.014 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BMRI.JK (5m, 5d)
+2026-04-25 17:32:09.021 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for BMRI.JK
+2026-04-25 17:32:09.022 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ASII.JK (5m, 5d)
+2026-04-25 17:32:09.026 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for ASII.JK
+2026-04-25 17:32:09.027 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: GOTO.JK (5m, 5d)
+2026-04-25 17:32:09.033 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for GOTO.JK
+2026-04-25 17:32:09.034 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BRIS.JK (5m, 5d)
+2026-04-25 17:32:09.040 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for BRIS.JK
+2026-04-25 17:32:09.041 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EMTK.JK (5m, 5d)
+2026-04-25 17:32:09.048 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for EMTK.JK
+2026-04-25 17:32:09.048 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: PTBA.JK (5m, 5d)
+2026-04-25 17:32:09.054 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for PTBA.JK
+2026-04-25 17:32:09.055 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: INCO.JK (5m, 5d)
+2026-04-25 17:32:09.060 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for INCO.JK
+2026-04-25 17:32:09.062 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ANTM.JK (5m, 5d)
+2026-04-25 17:32:09.069 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for ANTM.JK
+2026-04-25 17:32:09.069 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: UNTR.JK (5m, 5d)
+2026-04-25 17:32:09.075 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for UNTR.JK
+2026-04-25 17:32:09.077 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: HMSP.JK (5m, 5d)
+2026-04-25 17:32:09.083 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for HMSP.JK
+2026-04-25 17:32:09.085 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ICBP.JK (5m, 5d)
+2026-04-25 17:32:09.090 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for ICBP.JK
+2026-04-25 17:32:09.091 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EXCL.JK (5m, 5d)
+2026-04-25 17:32:09.098 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for EXCL.JK
+2026-04-25 17:32:09.100 | INFO     | engine.signal_engine:scan_all:223 - ✅ Scan selesai: 0 sinyal aktif dari 15 saham
+2026-04-25 17:32:09.201 | INFO     | __main__:run_scan:158 - ✅ Scan selesai: 0 sinyal aktif
+2026-04-25 17:37:09.439 | INFO     | __main__:run_scan:75 - 🔍 Mulai scan pasar...
+2026-04-25 17:37:09.439 | INFO     | __main__:run_scan:78 - 📰 Menganalisis sentimen & berita...
+2026-04-25 17:37:09.439 | WARNING  | engine.sentiment:analyze:83 - ⚠️ No news fetched, using neutral sentiment
+2026-04-25 17:37:09.439 | INFO     | engine.signal_engine:scan_all:197 - 🔍 Scanning 15 saham...
+2026-04-25 17:37:09.440 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBRI.JK (5m, 5d)
+2026-04-25 17:37:09.446 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for BBRI.JK
+2026-04-25 17:37:09.447 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBCA.JK (5m, 5d)
+2026-04-25 17:37:09.454 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for BBCA.JK
+2026-04-25 17:37:09.456 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TLKM.JK (5m, 5d)
+2026-04-25 17:37:09.462 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for TLKM.JK
+2026-04-25 17:37:09.463 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BMRI.JK (5m, 5d)
+2026-04-25 17:37:09.469 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for BMRI.JK
+2026-04-25 17:37:09.471 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ASII.JK (5m, 5d)
+2026-04-25 17:37:09.480 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for ASII.JK
+2026-04-25 17:37:09.481 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: GOTO.JK (5m, 5d)
+2026-04-25 17:37:09.489 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for GOTO.JK
+2026-04-25 17:37:09.491 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BRIS.JK (5m, 5d)
+2026-04-25 17:37:09.497 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for BRIS.JK
+2026-04-25 17:37:09.500 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EMTK.JK (5m, 5d)
+2026-04-25 17:37:09.508 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for EMTK.JK
+2026-04-25 17:37:09.509 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: PTBA.JK (5m, 5d)
+2026-04-25 17:37:09.517 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for PTBA.JK
+2026-04-25 17:37:09.518 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: INCO.JK (5m, 5d)
+2026-04-25 17:37:09.526 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for INCO.JK
+2026-04-25 17:37:09.528 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ANTM.JK (5m, 5d)
+2026-04-25 17:37:09.535 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for ANTM.JK
+2026-04-25 17:37:09.537 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: UNTR.JK (5m, 5d)
+2026-04-25 17:37:09.544 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for UNTR.JK
+2026-04-25 17:37:09.546 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: HMSP.JK (5m, 5d)
+2026-04-25 17:37:09.554 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for HMSP.JK
+2026-04-25 17:37:09.555 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ICBP.JK (5m, 5d)
+2026-04-25 17:37:09.563 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for ICBP.JK
+2026-04-25 17:37:09.564 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EXCL.JK (5m, 5d)
+2026-04-25 17:37:09.572 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for EXCL.JK
+2026-04-25 17:37:09.574 | INFO     | engine.signal_engine:scan_all:223 - ✅ Scan selesai: 0 sinyal aktif dari 15 saham
+2026-04-25 17:37:09.685 | INFO     | __main__:run_scan:158 - ✅ Scan selesai: 0 sinyal aktif
+2026-04-25 17:42:09.943 | INFO     | __main__:run_scan:75 - 🔍 Mulai scan pasar...
+2026-04-25 17:42:09.943 | INFO     | __main__:run_scan:78 - 📰 Menganalisis sentimen & berita...
+2026-04-25 17:42:09.947 | ERROR    | engine.sentiment:_fetch_gdelt:221 - ❌ GDELT error: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=Indonesia+economy+stock+market&mode=artlist&maxrecords=10&format=json&startdatetime=20260423174209 (Caused by NameResolutionError("HTTPSConnection(host='api.gdeltproject.org', port=443): Failed to resolve 'api.gdeltproject.org' ([Errno 11001] getaddrinfo failed)"))
+2026-04-25 17:42:09.950 | ERROR    | engine.sentiment:_fetch_gdelt:221 - ❌ GDELT error: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=IHSG+Jakarta+Stock+Exchange&mode=artlist&maxrecords=10&format=json&startdatetime=20260423174209 (Caused by NameResolutionError("HTTPSConnection(host='api.gdeltproject.org', port=443): Failed to resolve 'api.gdeltproject.org' ([Errno 11001] getaddrinfo failed)"))
+2026-04-25 17:42:09.953 | ERROR    | engine.sentiment:_fetch_gdelt:221 - ❌ GDELT error: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=geopolitical+risk+Asia+economy&mode=artlist&maxrecords=10&format=json&startdatetime=20260423174209 (Caused by NameResolutionError("HTTPSConnection(host='api.gdeltproject.org', port=443): Failed to resolve 'api.gdeltproject.org' ([Errno 11001] getaddrinfo failed)"))
+2026-04-25 17:42:09.953 | WARNING  | engine.sentiment:analyze:83 - ⚠️ No news fetched, using neutral sentiment
+2026-04-25 17:42:09.954 | INFO     | engine.signal_engine:scan_all:197 - 🔍 Scanning 15 saham...
+2026-04-25 17:42:09.954 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBRI.JK (5m, 5d)
+2026-04-25 17:42:09.963 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for BBRI.JK
+2026-04-25 17:42:09.964 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBCA.JK (5m, 5d)
+2026-04-25 17:42:09.973 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for BBCA.JK
+2026-04-25 17:42:09.974 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TLKM.JK (5m, 5d)
+2026-04-25 17:42:09.983 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for TLKM.JK
+2026-04-25 17:42:09.984 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BMRI.JK (5m, 5d)
+2026-04-25 17:42:09.994 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for BMRI.JK
+2026-04-25 17:42:09.995 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ASII.JK (5m, 5d)
+2026-04-25 17:42:10.002 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for ASII.JK
+2026-04-25 17:42:10.003 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: GOTO.JK (5m, 5d)
+2026-04-25 17:42:10.013 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for GOTO.JK
+2026-04-25 17:42:10.015 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BRIS.JK (5m, 5d)
+2026-04-25 17:42:10.023 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for BRIS.JK
+2026-04-25 17:42:10.026 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EMTK.JK (5m, 5d)
+2026-04-25 17:42:10.035 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for EMTK.JK
+2026-04-25 17:42:10.036 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: PTBA.JK (5m, 5d)
+2026-04-25 17:42:10.045 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for PTBA.JK
+2026-04-25 17:42:10.046 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: INCO.JK (5m, 5d)
+2026-04-25 17:42:10.052 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for INCO.JK
+2026-04-25 17:42:10.053 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ANTM.JK (5m, 5d)
+2026-04-25 17:42:10.062 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for ANTM.JK
+2026-04-25 17:42:10.063 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: UNTR.JK (5m, 5d)
+2026-04-25 17:42:10.070 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for UNTR.JK
+2026-04-25 17:42:10.073 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: HMSP.JK (5m, 5d)
+2026-04-25 17:42:10.081 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for HMSP.JK
+2026-04-25 17:42:10.083 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ICBP.JK (5m, 5d)
+2026-04-25 17:42:10.089 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for ICBP.JK
+2026-04-25 17:42:10.090 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EXCL.JK (5m, 5d)
+2026-04-25 17:42:10.097 | WARNING  | engine.data_manager:get_stock_data:42 - ⚠️ No data for EXCL.JK
+2026-04-25 17:42:10.098 | INFO     | engine.signal_engine:scan_all:223 - ✅ Scan selesai: 0 sinyal aktif dari 15 saham
+2026-04-25 17:42:10.212 | INFO     | __main__:run_scan:158 - ✅ Scan selesai: 0 sinyal aktif
+2026-04-25 17:43:08.618 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 4
+2026-04-25 17:47:10.513 | INFO     | __main__:run_scan:75 - 🔍 Mulai scan pasar...
+2026-04-25 17:47:10.513 | INFO     | __main__:run_scan:78 - 📰 Menganalisis sentimen & berita...
+2026-04-25 17:47:10.513 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: crisis_group
+2026-04-25 17:47:12.353 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: geopolitical_monitor
+2026-04-25 17:47:14.824 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: world_monitor
+2026-04-25 17:47:15.659 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: detik_finance
+2026-04-25 17:47:16.042 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: bisnis_com
+2026-04-25 17:47:16.507 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: kontan
+2026-04-25 17:47:16.802 | INFO     | engine.sentiment:analyze:115 - 📰 Sentiment: score=35.0 action=SELL news=30 geo_risk=critical
+2026-04-25 17:47:16.802 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>GEOPOLITICAL ALERT: CRITICAL</b>
+━━━━━━━━━━━━━━━━━━━
+⚠️ RISIKO TINGGI: Ketidakstabilan geopolit
+2026-04-25 17:47:16.802 | INFO     | engine.signal_engine:scan_all:197 - 🔍 Scanning 15 saham...
+2026-04-25 17:47:16.803 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBRI.JK (5m, 5d)
+2026-04-25 17:47:17.033 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 17:47:17.033 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBCA.JK (5m, 5d)
+2026-04-25 17:47:17.158 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBCA.JK: Diabaikan, score=41.6 (Mencari sinyal BUY saja)
+2026-04-25 17:47:17.158 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TLKM.JK (5m, 5d)
+2026-04-25 17:47:17.295 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ TLKM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 17:47:17.295 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BMRI.JK (5m, 5d)
+2026-04-25 17:47:17.428 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BMRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 17:47:17.430 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ASII.JK (5m, 5d)
+2026-04-25 17:47:17.557 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ASII.JK: Diabaikan, score=32.2 (Mencari sinyal BUY saja)
+2026-04-25 17:47:17.558 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: GOTO.JK (5m, 5d)
+2026-04-25 17:47:17.688 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ GOTO.JK: Diabaikan, score=29.0 (Mencari sinyal BUY saja)
+2026-04-25 17:47:17.689 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BRIS.JK (5m, 5d)
+2026-04-25 17:47:17.809 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BRIS.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 17:47:17.809 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EMTK.JK (5m, 5d)
+2026-04-25 17:47:17.980 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EMTK.JK: Diabaikan, score=34.4 (Mencari sinyal BUY saja)
+2026-04-25 17:47:17.980 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: PTBA.JK (5m, 5d)
+2026-04-25 17:47:18.120 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ PTBA.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 17:47:18.121 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: INCO.JK (5m, 5d)
+2026-04-25 17:47:18.242 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ INCO.JK: Diabaikan, score=32.6 (Mencari sinyal BUY saja)
+2026-04-25 17:47:18.243 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ANTM.JK (5m, 5d)
+2026-04-25 17:47:18.370 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ANTM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 17:47:18.371 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: UNTR.JK (5m, 5d)
+2026-04-25 17:47:18.489 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ UNTR.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 17:47:18.490 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: HMSP.JK (5m, 5d)
+2026-04-25 17:47:18.626 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ HMSP.JK: Diabaikan, score=36.7 (Mencari sinyal BUY saja)
+2026-04-25 17:47:18.626 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ICBP.JK (5m, 5d)
+2026-04-25 17:47:18.759 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ICBP.JK: Diabaikan, score=37.1 (Mencari sinyal BUY saja)
+2026-04-25 17:47:18.760 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EXCL.JK (5m, 5d)
+2026-04-25 17:47:18.889 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EXCL.JK: Diabaikan, score=27.6 (Mencari sinyal BUY saja)
+2026-04-25 17:47:18.890 | INFO     | engine.signal_engine:scan_all:223 - ✅ Scan selesai: 0 sinyal aktif dari 15 saham
+2026-04-25 17:47:20.489 | INFO     | __main__:run_scan:158 - ✅ Scan selesai: 0 sinyal aktif
+2026-04-25 17:48:24.517 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 3
+2026-04-25 17:48:25.588 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 4
+2026-04-25 17:48:32.501 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 3
+2026-04-25 17:48:33.154 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 4
+2026-04-25 17:48:36.966 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 3
+2026-04-25 17:48:38.523 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 2
+2026-04-25 17:52:20.799 | INFO     | __main__:run_scan:75 - 🔍 Mulai scan pasar...
+2026-04-25 17:52:20.800 | INFO     | __main__:run_scan:78 - 📰 Menganalisis sentimen & berita...
+2026-04-25 17:52:20.800 | INFO     | engine.sentiment:analyze:115 - 📰 Sentiment: score=35.0 action=SELL news=30 geo_risk=critical
+2026-04-25 17:52:20.800 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>GEOPOLITICAL ALERT: CRITICAL</b>
+━━━━━━━━━━━━━━━━━━━
+⚠️ RISIKO TINGGI: Ketidakstabilan geopolit
+2026-04-25 17:52:20.801 | INFO     | engine.signal_engine:scan_all:197 - 🔍 Scanning 15 saham...
+2026-04-25 17:52:20.801 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBRI.JK (5m, 5d)
+2026-04-25 17:52:21.106 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 17:52:21.106 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBCA.JK (5m, 5d)
+2026-04-25 17:52:21.263 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBCA.JK: Diabaikan, score=41.6 (Mencari sinyal BUY saja)
+2026-04-25 17:52:21.264 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TLKM.JK (5m, 5d)
+2026-04-25 17:52:21.412 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ TLKM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 17:52:21.412 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BMRI.JK (5m, 5d)
+2026-04-25 17:52:21.589 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BMRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 17:52:21.591 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ASII.JK (5m, 5d)
+2026-04-25 17:52:21.746 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ASII.JK: Diabaikan, score=32.2 (Mencari sinyal BUY saja)
+2026-04-25 17:52:21.746 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: GOTO.JK (5m, 5d)
+2026-04-25 17:52:21.908 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ GOTO.JK: Diabaikan, score=29.0 (Mencari sinyal BUY saja)
+2026-04-25 17:52:21.908 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BRIS.JK (5m, 5d)
+2026-04-25 17:52:22.034 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BRIS.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 17:52:22.035 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EMTK.JK (5m, 5d)
+2026-04-25 17:52:22.179 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EMTK.JK: Diabaikan, score=34.4 (Mencari sinyal BUY saja)
+2026-04-25 17:52:22.179 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: PTBA.JK (5m, 5d)
+2026-04-25 17:52:22.307 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ PTBA.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 17:52:22.308 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: INCO.JK (5m, 5d)
+2026-04-25 17:52:22.436 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ INCO.JK: Diabaikan, score=32.6 (Mencari sinyal BUY saja)
+2026-04-25 17:52:22.437 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ANTM.JK (5m, 5d)
+2026-04-25 17:52:22.567 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ANTM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 17:52:22.568 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: UNTR.JK (5m, 5d)
+2026-04-25 17:52:22.692 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ UNTR.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 17:52:22.694 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: HMSP.JK (5m, 5d)
+2026-04-25 17:52:22.883 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ HMSP.JK: Diabaikan, score=36.7 (Mencari sinyal BUY saja)
+2026-04-25 17:52:22.883 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ICBP.JK (5m, 5d)
+2026-04-25 17:52:23.023 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ICBP.JK: Diabaikan, score=37.1 (Mencari sinyal BUY saja)
+2026-04-25 17:52:23.023 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EXCL.JK (5m, 5d)
+2026-04-25 17:52:23.166 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EXCL.JK: Diabaikan, score=27.6 (Mencari sinyal BUY saja)
+2026-04-25 17:52:23.166 | INFO     | engine.signal_engine:scan_all:223 - ✅ Scan selesai: 0 sinyal aktif dari 15 saham
+2026-04-25 17:52:24.726 | INFO     | __main__:run_scan:158 - ✅ Scan selesai: 0 sinyal aktif
+2026-04-25 17:54:03.023 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 1
+2026-04-25 17:54:03.669 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 2
+2026-04-25 17:54:08.696 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 1
+2026-04-25 17:54:11.545 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 0
+2026-04-25 17:54:15.452 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 1
+2026-04-25 17:56:14.237 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 0
+2026-04-25 17:56:14.984 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 1
+2026-04-25 17:56:37.047 | ERROR    | dashboard.server:websocket_endpoint:71 - WS error: local variable '_clients' referenced before assignment
+2026-04-25 17:56:40.380 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 1
+2026-04-25 17:56:48.434 | ERROR    | dashboard.server:websocket_endpoint:71 - WS error: local variable '_clients' referenced before assignment
+2026-04-25 17:56:51.764 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 1
+2026-04-25 17:57:24.963 | INFO     | __main__:run_scan:75 - 🔍 Mulai scan pasar...
+2026-04-25 17:57:24.963 | INFO     | __main__:run_scan:78 - 📰 Menganalisis sentimen & berita...
+2026-04-25 17:57:24.963 | INFO     | engine.sentiment:analyze:115 - 📰 Sentiment: score=35.0 action=SELL news=30 geo_risk=critical
+2026-04-25 17:57:24.964 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>GEOPOLITICAL ALERT: CRITICAL</b>
+━━━━━━━━━━━━━━━━━━━
+⚠️ RISIKO TINGGI: Ketidakstabilan geopolit
+2026-04-25 17:57:24.964 | INFO     | engine.signal_engine:scan_all:197 - 🔍 Scanning 15 saham...
+2026-04-25 17:57:24.964 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBRI.JK (5m, 5d)
+2026-04-25 17:57:25.178 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 17:57:25.180 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBCA.JK (5m, 5d)
+2026-04-25 17:57:25.298 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBCA.JK: Diabaikan, score=41.6 (Mencari sinyal BUY saja)
+2026-04-25 17:57:25.300 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TLKM.JK (5m, 5d)
+2026-04-25 17:57:25.428 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ TLKM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 17:57:25.429 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BMRI.JK (5m, 5d)
+2026-04-25 17:57:25.690 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BMRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 17:57:25.691 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ASII.JK (5m, 5d)
+2026-04-25 17:57:25.824 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ASII.JK: Diabaikan, score=32.2 (Mencari sinyal BUY saja)
+2026-04-25 17:57:25.824 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: GOTO.JK (5m, 5d)
+2026-04-25 17:57:25.949 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ GOTO.JK: Diabaikan, score=29.0 (Mencari sinyal BUY saja)
+2026-04-25 17:57:25.949 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BRIS.JK (5m, 5d)
+2026-04-25 17:57:26.084 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BRIS.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 17:57:26.085 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EMTK.JK (5m, 5d)
+2026-04-25 17:57:26.223 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EMTK.JK: Diabaikan, score=34.4 (Mencari sinyal BUY saja)
+2026-04-25 17:57:26.223 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: PTBA.JK (5m, 5d)
+2026-04-25 17:57:26.361 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ PTBA.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 17:57:26.361 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: INCO.JK (5m, 5d)
+2026-04-25 17:57:26.487 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ INCO.JK: Diabaikan, score=32.6 (Mencari sinyal BUY saja)
+2026-04-25 17:57:26.488 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ANTM.JK (5m, 5d)
+2026-04-25 17:57:26.627 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ANTM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 17:57:26.627 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: UNTR.JK (5m, 5d)
+2026-04-25 17:57:26.755 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ UNTR.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 17:57:26.755 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: HMSP.JK (5m, 5d)
+2026-04-25 17:57:26.901 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ HMSP.JK: Diabaikan, score=36.7 (Mencari sinyal BUY saja)
+2026-04-25 17:57:26.902 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ICBP.JK (5m, 5d)
+2026-04-25 17:57:27.034 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ICBP.JK: Diabaikan, score=37.1 (Mencari sinyal BUY saja)
+2026-04-25 17:57:27.035 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EXCL.JK (5m, 5d)
+2026-04-25 17:57:27.163 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EXCL.JK: Diabaikan, score=27.6 (Mencari sinyal BUY saja)
+2026-04-25 17:57:27.163 | INFO     | engine.signal_engine:scan_all:223 - ✅ Scan selesai: 0 sinyal aktif dari 15 saham
+2026-04-25 17:57:28.721 | INFO     | __main__:run_scan:158 - ✅ Scan selesai: 0 sinyal aktif
+2026-04-25 18:02:28.985 | INFO     | __main__:run_scan:75 - 🔍 Mulai scan pasar...
+2026-04-25 18:02:28.985 | INFO     | __main__:run_scan:78 - 📰 Menganalisis sentimen & berita...
+2026-04-25 18:02:28.985 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: crisis_group
+2026-04-25 18:02:30.663 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: geopolitical_monitor
+2026-04-25 18:02:33.223 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: world_monitor
+2026-04-25 18:02:33.627 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: detik_finance
+2026-04-25 18:02:33.978 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: bisnis_com
+2026-04-25 18:02:34.411 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: kontan
+2026-04-25 18:02:34.665 | INFO     | engine.sentiment:analyze:115 - 📰 Sentiment: score=35.0 action=SELL news=30 geo_risk=critical
+2026-04-25 18:02:34.665 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>GEOPOLITICAL ALERT: CRITICAL</b>
+━━━━━━━━━━━━━━━━━━━
+⚠️ RISIKO TINGGI: Ketidakstabilan geopolit
+2026-04-25 18:02:34.665 | INFO     | engine.signal_engine:scan_all:197 - 🔍 Scanning 15 saham...
+2026-04-25 18:02:34.666 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBRI.JK (5m, 5d)
+2026-04-25 18:02:34.918 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:02:34.919 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBCA.JK (5m, 5d)
+2026-04-25 18:02:35.086 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBCA.JK: Diabaikan, score=41.6 (Mencari sinyal BUY saja)
+2026-04-25 18:02:35.087 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TLKM.JK (5m, 5d)
+2026-04-25 18:02:35.235 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ TLKM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:02:35.235 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BMRI.JK (5m, 5d)
+2026-04-25 18:02:35.363 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BMRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:02:35.363 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ASII.JK (5m, 5d)
+2026-04-25 18:02:35.479 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ASII.JK: Diabaikan, score=32.2 (Mencari sinyal BUY saja)
+2026-04-25 18:02:35.480 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: GOTO.JK (5m, 5d)
+2026-04-25 18:02:35.602 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ GOTO.JK: Diabaikan, score=29.0 (Mencari sinyal BUY saja)
+2026-04-25 18:02:35.603 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BRIS.JK (5m, 5d)
+2026-04-25 18:02:35.720 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BRIS.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:02:35.720 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EMTK.JK (5m, 5d)
+2026-04-25 18:02:35.835 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EMTK.JK: Diabaikan, score=34.4 (Mencari sinyal BUY saja)
+2026-04-25 18:02:35.836 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: PTBA.JK (5m, 5d)
+2026-04-25 18:02:35.947 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ PTBA.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:02:35.947 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: INCO.JK (5m, 5d)
+2026-04-25 18:02:36.061 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ INCO.JK: Diabaikan, score=32.6 (Mencari sinyal BUY saja)
+2026-04-25 18:02:36.061 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ANTM.JK (5m, 5d)
+2026-04-25 18:02:36.177 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ANTM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:02:36.177 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: UNTR.JK (5m, 5d)
+2026-04-25 18:02:36.315 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ UNTR.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:02:36.315 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: HMSP.JK (5m, 5d)
+2026-04-25 18:02:36.431 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ HMSP.JK: Diabaikan, score=36.7 (Mencari sinyal BUY saja)
+2026-04-25 18:02:36.432 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ICBP.JK (5m, 5d)
+2026-04-25 18:02:36.553 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ICBP.JK: Diabaikan, score=37.1 (Mencari sinyal BUY saja)
+2026-04-25 18:02:36.553 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EXCL.JK (5m, 5d)
+2026-04-25 18:02:36.682 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EXCL.JK: Diabaikan, score=27.6 (Mencari sinyal BUY saja)
+2026-04-25 18:02:36.684 | INFO     | engine.signal_engine:scan_all:223 - ✅ Scan selesai: 0 sinyal aktif dari 15 saham
+2026-04-25 18:02:38.152 | INFO     | __main__:run_scan:158 - ✅ Scan selesai: 0 sinyal aktif
+2026-04-25 18:04:18.637 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 0
+2026-04-25 18:04:19.427 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 1
+2026-04-25 18:04:38.860 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 0
+2026-04-25 18:04:47.850 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 1
+2026-04-25 18:07:38.401 | INFO     | __main__:run_scan:75 - 🔍 Mulai scan pasar...
+2026-04-25 18:07:38.401 | INFO     | __main__:run_scan:78 - 📰 Menganalisis sentimen & berita...
+2026-04-25 18:07:38.402 | INFO     | engine.sentiment:analyze:115 - 📰 Sentiment: score=35.0 action=SELL news=30 geo_risk=critical
+2026-04-25 18:07:38.402 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>GEOPOLITICAL ALERT: CRITICAL</b>
+━━━━━━━━━━━━━━━━━━━
+⚠️ RISIKO TINGGI: Ketidakstabilan geopolit
+2026-04-25 18:07:38.403 | INFO     | engine.signal_engine:scan_all:197 - 🔍 Scanning 15 saham...
+2026-04-25 18:07:38.403 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBRI.JK (5m, 5d)
+2026-04-25 18:07:38.651 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:07:38.651 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBCA.JK (5m, 5d)
+2026-04-25 18:07:38.839 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBCA.JK: Diabaikan, score=41.6 (Mencari sinyal BUY saja)
+2026-04-25 18:07:38.840 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TLKM.JK (5m, 5d)
+2026-04-25 18:07:39.018 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ TLKM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:07:39.019 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BMRI.JK (5m, 5d)
+2026-04-25 18:07:39.185 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BMRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:07:39.185 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ASII.JK (5m, 5d)
+2026-04-25 18:07:39.367 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ASII.JK: Diabaikan, score=32.2 (Mencari sinyal BUY saja)
+2026-04-25 18:07:39.368 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: GOTO.JK (5m, 5d)
+2026-04-25 18:07:39.519 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ GOTO.JK: Diabaikan, score=29.0 (Mencari sinyal BUY saja)
+2026-04-25 18:07:39.520 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BRIS.JK (5m, 5d)
+2026-04-25 18:07:39.690 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BRIS.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:07:39.691 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EMTK.JK (5m, 5d)
+2026-04-25 18:07:39.850 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EMTK.JK: Diabaikan, score=34.4 (Mencari sinyal BUY saja)
+2026-04-25 18:07:39.851 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: PTBA.JK (5m, 5d)
+2026-04-25 18:07:40.014 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ PTBA.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:07:40.014 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: INCO.JK (5m, 5d)
+2026-04-25 18:07:40.176 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ INCO.JK: Diabaikan, score=32.6 (Mencari sinyal BUY saja)
+2026-04-25 18:07:40.177 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ANTM.JK (5m, 5d)
+2026-04-25 18:07:40.335 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ANTM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:07:40.336 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: UNTR.JK (5m, 5d)
+2026-04-25 18:07:40.506 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ UNTR.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:07:40.506 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: HMSP.JK (5m, 5d)
+2026-04-25 18:07:40.698 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ HMSP.JK: Diabaikan, score=36.7 (Mencari sinyal BUY saja)
+2026-04-25 18:07:40.698 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ICBP.JK (5m, 5d)
+2026-04-25 18:07:40.974 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ICBP.JK: Diabaikan, score=37.1 (Mencari sinyal BUY saja)
+2026-04-25 18:07:40.974 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EXCL.JK (5m, 5d)
+2026-04-25 18:07:41.212 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EXCL.JK: Diabaikan, score=27.6 (Mencari sinyal BUY saja)
+2026-04-25 18:07:41.213 | INFO     | engine.signal_engine:scan_all:223 - ✅ Scan selesai: 0 sinyal aktif dari 15 saham
+2026-04-25 18:07:42.816 | INFO     | __main__:run_scan:158 - ✅ Scan selesai: 0 sinyal aktif
+2026-04-25 18:10:32.926 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 0
+2026-04-25 18:10:33.735 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 1
+2026-04-25 18:11:13.373 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 0
+2026-04-25 18:11:14.100 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 1
+2026-04-25 18:12:43.038 | INFO     | __main__:run_scan:75 - 🔍 Mulai scan pasar...
+2026-04-25 18:12:43.038 | INFO     | __main__:run_scan:78 - 📰 Menganalisis sentimen & berita...
+2026-04-25 18:12:58.140 | ERROR    | engine.sentiment:_fetch_gdelt:221 - ❌ GDELT error: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=Indonesia+economy+stock+market&mode=artlist&maxrecords=10&format=json&startdatetime=20260423181243 (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.gdeltproject.org', port=443) at 0x21ca7925ea0>, 'Connection to api.gdeltproject.org timed out. (connect timeout=15)'))
+2026-04-25 18:13:30.086 | INFO     | engine.sentiment:analyze:115 - 📰 Sentiment: score=35.0 action=SELL news=40 geo_risk=critical
+2026-04-25 18:13:30.086 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>GEOPOLITICAL ALERT: CRITICAL</b>
+━━━━━━━━━━━━━━━━━━━
+⚠️ RISIKO TINGGI: Ketidakstabilan geopolit
+2026-04-25 18:13:30.086 | INFO     | engine.signal_engine:scan_all:197 - 🔍 Scanning 15 saham...
+2026-04-25 18:13:30.086 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBRI.JK (5m, 5d)
+2026-04-25 18:13:30.287 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:13:30.288 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBCA.JK (5m, 5d)
+2026-04-25 18:13:30.402 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBCA.JK: Diabaikan, score=41.6 (Mencari sinyal BUY saja)
+2026-04-25 18:13:30.402 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TLKM.JK (5m, 5d)
+2026-04-25 18:13:30.518 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ TLKM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:13:30.519 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BMRI.JK (5m, 5d)
+2026-04-25 18:13:30.668 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BMRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:13:30.668 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ASII.JK (5m, 5d)
+2026-04-25 18:13:30.781 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ASII.JK: Diabaikan, score=32.2 (Mencari sinyal BUY saja)
+2026-04-25 18:13:30.782 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: GOTO.JK (5m, 5d)
+2026-04-25 18:13:30.888 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ GOTO.JK: Diabaikan, score=29.0 (Mencari sinyal BUY saja)
+2026-04-25 18:13:30.889 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BRIS.JK (5m, 5d)
+2026-04-25 18:13:31.011 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BRIS.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:13:31.012 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EMTK.JK (5m, 5d)
+2026-04-25 18:13:31.139 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EMTK.JK: Diabaikan, score=34.4 (Mencari sinyal BUY saja)
+2026-04-25 18:13:31.140 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: PTBA.JK (5m, 5d)
+2026-04-25 18:13:31.287 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 0
+2026-04-25 18:13:31.303 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ PTBA.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:13:31.303 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: INCO.JK (5m, 5d)
+2026-04-25 18:13:31.448 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ INCO.JK: Diabaikan, score=32.6 (Mencari sinyal BUY saja)
+2026-04-25 18:13:31.451 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ANTM.JK (5m, 5d)
+2026-04-25 18:13:31.568 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ANTM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:13:31.568 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: UNTR.JK (5m, 5d)
+2026-04-25 18:13:31.702 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ UNTR.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:13:31.703 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: HMSP.JK (5m, 5d)
+2026-04-25 18:13:31.969 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ HMSP.JK: Diabaikan, score=36.7 (Mencari sinyal BUY saja)
+2026-04-25 18:13:31.969 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ICBP.JK (5m, 5d)
+2026-04-25 18:13:32.173 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ICBP.JK: Diabaikan, score=37.1 (Mencari sinyal BUY saja)
+2026-04-25 18:13:32.173 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EXCL.JK (5m, 5d)
+2026-04-25 18:13:32.288 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EXCL.JK: Diabaikan, score=27.6 (Mencari sinyal BUY saja)
+2026-04-25 18:13:32.288 | INFO     | engine.signal_engine:scan_all:223 - ✅ Scan selesai: 0 sinyal aktif dari 15 saham
+2026-04-25 18:13:32.407 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 1
+2026-04-25 18:13:34.374 | INFO     | __main__:run_scan:158 - ✅ Scan selesai: 0 sinyal aktif
+2026-04-25 18:16:54.665 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 0
+2026-04-25 18:16:55.609 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 1
+2026-04-25 18:17:11.897 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 0
+2026-04-25 18:17:12.745 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 1
+2026-04-25 18:17:25.797 | ERROR    | dashboard.server:websocket_endpoint:71 - WS error: local variable '_clients' referenced before assignment
+2026-04-25 18:17:29.126 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 1
+2026-04-25 18:18:02.457 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 0
+2026-04-25 18:18:04.624 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 1
+2026-04-25 18:18:34.647 | INFO     | __main__:run_scan:75 - 🔍 Mulai scan pasar...
+2026-04-25 18:18:34.647 | INFO     | __main__:run_scan:78 - 📰 Menganalisis sentimen & berita...
+2026-04-25 18:18:34.647 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: crisis_group
+2026-04-25 18:18:36.393 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: geopolitical_monitor
+2026-04-25 18:18:38.779 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: world_monitor
+2026-04-25 18:18:39.247 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: detik_finance
+2026-04-25 18:18:39.604 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: bisnis_com
+2026-04-25 18:18:40.017 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: kontan
+2026-04-25 18:18:41.147 | INFO     | engine.sentiment:analyze:115 - 📰 Sentiment: score=35.0 action=SELL news=40 geo_risk=critical
+2026-04-25 18:18:41.147 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>GEOPOLITICAL ALERT: CRITICAL</b>
+━━━━━━━━━━━━━━━━━━━
+⚠️ RISIKO TINGGI: Ketidakstabilan geopolit
+2026-04-25 18:18:41.148 | INFO     | engine.signal_engine:scan_all:197 - 🔍 Scanning 15 saham...
+2026-04-25 18:18:41.148 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBRI.JK (5m, 5d)
+2026-04-25 18:18:42.028 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:18:42.029 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBCA.JK (5m, 5d)
+2026-04-25 18:18:42.393 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBCA.JK: Diabaikan, score=41.6 (Mencari sinyal BUY saja)
+2026-04-25 18:18:42.393 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TLKM.JK (5m, 5d)
+2026-04-25 18:18:42.732 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ TLKM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:18:42.733 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BMRI.JK (5m, 5d)
+2026-04-25 18:18:43.072 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BMRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:18:43.072 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ASII.JK (5m, 5d)
+2026-04-25 18:18:43.406 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ASII.JK: Diabaikan, score=32.2 (Mencari sinyal BUY saja)
+2026-04-25 18:18:43.407 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: GOTO.JK (5m, 5d)
+2026-04-25 18:18:43.755 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ GOTO.JK: Diabaikan, score=29.0 (Mencari sinyal BUY saja)
+2026-04-25 18:18:43.756 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BRIS.JK (5m, 5d)
+2026-04-25 18:18:44.097 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BRIS.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:18:44.098 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EMTK.JK (5m, 5d)
+2026-04-25 18:18:44.441 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EMTK.JK: Diabaikan, score=34.4 (Mencari sinyal BUY saja)
+2026-04-25 18:18:44.441 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: PTBA.JK (5m, 5d)
+2026-04-25 18:18:44.779 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ PTBA.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:18:44.780 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: INCO.JK (5m, 5d)
+2026-04-25 18:18:45.122 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ INCO.JK: Diabaikan, score=32.6 (Mencari sinyal BUY saja)
+2026-04-25 18:18:45.123 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ANTM.JK (5m, 5d)
+2026-04-25 18:18:45.468 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ANTM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:18:45.468 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: UNTR.JK (5m, 5d)
+2026-04-25 18:18:45.812 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ UNTR.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:18:45.814 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: HMSP.JK (5m, 5d)
+2026-04-25 18:18:46.157 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ HMSP.JK: Diabaikan, score=36.7 (Mencari sinyal BUY saja)
+2026-04-25 18:18:46.157 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ICBP.JK (5m, 5d)
+2026-04-25 18:18:46.499 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ICBP.JK: Diabaikan, score=37.1 (Mencari sinyal BUY saja)
+2026-04-25 18:18:46.499 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EXCL.JK (5m, 5d)
+2026-04-25 18:18:46.839 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EXCL.JK: Diabaikan, score=27.6 (Mencari sinyal BUY saja)
+2026-04-25 18:18:46.840 | INFO     | engine.signal_engine:scan_all:223 - ✅ Scan selesai: 0 sinyal aktif dari 15 saham
+2026-04-25 18:18:51.632 | INFO     | __main__:run_scan:158 - ✅ Scan selesai: 0 sinyal aktif
+2026-04-25 18:20:00.661 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 0
+2026-04-25 18:20:01.629 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 1
+2026-04-25 18:23:51.902 | INFO     | __main__:run_scan:75 - 🔍 Mulai scan pasar...
+2026-04-25 18:23:51.902 | INFO     | __main__:run_scan:78 - 📰 Menganalisis sentimen & berita...
+2026-04-25 18:23:51.902 | INFO     | engine.sentiment:analyze:115 - 📰 Sentiment: score=35.0 action=SELL news=40 geo_risk=critical
+2026-04-25 18:23:51.902 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>GEOPOLITICAL ALERT: CRITICAL</b>
+━━━━━━━━━━━━━━━━━━━
+⚠️ RISIKO TINGGI: Ketidakstabilan geopolit
+2026-04-25 18:23:51.903 | INFO     | engine.signal_engine:scan_all:197 - 🔍 Scanning 15 saham...
+2026-04-25 18:23:51.903 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBRI.JK (5m, 5d)
+2026-04-25 18:23:52.110 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:23:52.111 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBCA.JK (5m, 5d)
+2026-04-25 18:23:52.218 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBCA.JK: Diabaikan, score=41.6 (Mencari sinyal BUY saja)
+2026-04-25 18:23:52.219 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TLKM.JK (5m, 5d)
+2026-04-25 18:23:52.325 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ TLKM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:23:52.325 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BMRI.JK (5m, 5d)
+2026-04-25 18:23:52.442 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BMRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:23:52.442 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ASII.JK (5m, 5d)
+2026-04-25 18:23:52.570 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ASII.JK: Diabaikan, score=32.2 (Mencari sinyal BUY saja)
+2026-04-25 18:23:52.570 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: GOTO.JK (5m, 5d)
+2026-04-25 18:23:52.691 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ GOTO.JK: Diabaikan, score=29.0 (Mencari sinyal BUY saja)
+2026-04-25 18:23:52.693 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BRIS.JK (5m, 5d)
+2026-04-25 18:23:52.807 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BRIS.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:23:52.807 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EMTK.JK (5m, 5d)
+2026-04-25 18:23:52.918 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EMTK.JK: Diabaikan, score=34.4 (Mencari sinyal BUY saja)
+2026-04-25 18:23:52.918 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: PTBA.JK (5m, 5d)
+2026-04-25 18:23:53.025 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ PTBA.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:23:53.025 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: INCO.JK (5m, 5d)
+2026-04-25 18:23:53.134 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ INCO.JK: Diabaikan, score=32.6 (Mencari sinyal BUY saja)
+2026-04-25 18:23:53.134 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ANTM.JK (5m, 5d)
+2026-04-25 18:23:53.239 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ANTM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:23:53.239 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: UNTR.JK (5m, 5d)
+2026-04-25 18:23:53.357 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ UNTR.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:23:53.357 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: HMSP.JK (5m, 5d)
+2026-04-25 18:23:53.461 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ HMSP.JK: Diabaikan, score=36.7 (Mencari sinyal BUY saja)
+2026-04-25 18:23:53.462 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ICBP.JK (5m, 5d)
+2026-04-25 18:23:53.566 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ICBP.JK: Diabaikan, score=37.1 (Mencari sinyal BUY saja)
+2026-04-25 18:23:53.566 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EXCL.JK (5m, 5d)
+2026-04-25 18:23:53.677 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EXCL.JK: Diabaikan, score=27.6 (Mencari sinyal BUY saja)
+2026-04-25 18:23:53.677 | INFO     | engine.signal_engine:scan_all:223 - ✅ Scan selesai: 0 sinyal aktif dari 15 saham
+2026-04-25 18:23:54.943 | INFO     | __main__:run_scan:158 - ✅ Scan selesai: 0 sinyal aktif
+2026-04-25 18:24:17.810 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 0
+2026-04-25 18:24:18.730 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 1
+2026-04-25 18:24:42.946 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 0
+2026-04-25 18:24:43.833 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 1
+2026-04-25 18:26:40.150 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 0
+2026-04-25 18:26:42.309 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 1
+2026-04-25 18:28:42.886 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 0
+2026-04-25 18:28:43.624 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 1
+2026-04-25 18:28:55.199 | INFO     | __main__:run_scan:75 - 🔍 Mulai scan pasar...
+2026-04-25 18:28:55.200 | INFO     | __main__:run_scan:78 - 📰 Menganalisis sentimen & berita...
+2026-04-25 18:28:55.200 | INFO     | engine.sentiment:analyze:115 - 📰 Sentiment: score=35.0 action=SELL news=40 geo_risk=critical
+2026-04-25 18:28:55.201 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>GEOPOLITICAL ALERT: CRITICAL</b>
+━━━━━━━━━━━━━━━━━━━
+⚠️ RISIKO TINGGI: Ketidakstabilan geopolit
+2026-04-25 18:28:55.201 | INFO     | engine.signal_engine:scan_all:197 - 🔍 Scanning 15 saham...
+2026-04-25 18:28:55.201 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBRI.JK (5m, 5d)
+2026-04-25 18:28:55.404 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:28:55.405 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBCA.JK (5m, 5d)
+2026-04-25 18:28:55.516 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBCA.JK: Diabaikan, score=41.6 (Mencari sinyal BUY saja)
+2026-04-25 18:28:55.516 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TLKM.JK (5m, 5d)
+2026-04-25 18:28:55.627 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ TLKM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:28:55.628 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BMRI.JK (5m, 5d)
+2026-04-25 18:28:55.752 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BMRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:28:55.752 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ASII.JK (5m, 5d)
+2026-04-25 18:28:55.880 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ASII.JK: Diabaikan, score=32.2 (Mencari sinyal BUY saja)
+2026-04-25 18:28:55.880 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: GOTO.JK (5m, 5d)
+2026-04-25 18:28:56.009 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ GOTO.JK: Diabaikan, score=29.0 (Mencari sinyal BUY saja)
+2026-04-25 18:28:56.010 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BRIS.JK (5m, 5d)
+2026-04-25 18:28:56.143 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BRIS.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:28:56.144 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EMTK.JK (5m, 5d)
+2026-04-25 18:28:56.261 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EMTK.JK: Diabaikan, score=34.4 (Mencari sinyal BUY saja)
+2026-04-25 18:28:56.263 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: PTBA.JK (5m, 5d)
+2026-04-25 18:28:56.455 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ PTBA.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:28:56.455 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: INCO.JK (5m, 5d)
+2026-04-25 18:28:56.571 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ INCO.JK: Diabaikan, score=32.6 (Mencari sinyal BUY saja)
+2026-04-25 18:28:56.571 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ANTM.JK (5m, 5d)
+2026-04-25 18:28:56.681 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ANTM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:28:56.682 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: UNTR.JK (5m, 5d)
+2026-04-25 18:28:56.799 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ UNTR.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:28:56.799 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: HMSP.JK (5m, 5d)
+2026-04-25 18:28:56.910 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ HMSP.JK: Diabaikan, score=36.7 (Mencari sinyal BUY saja)
+2026-04-25 18:28:56.911 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ICBP.JK (5m, 5d)
+2026-04-25 18:28:57.036 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ICBP.JK: Diabaikan, score=37.1 (Mencari sinyal BUY saja)
+2026-04-25 18:28:57.036 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EXCL.JK (5m, 5d)
+2026-04-25 18:28:57.166 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EXCL.JK: Diabaikan, score=27.6 (Mencari sinyal BUY saja)
+2026-04-25 18:28:57.166 | INFO     | engine.signal_engine:scan_all:223 - ✅ Scan selesai: 0 sinyal aktif dari 15 saham
+2026-04-25 18:28:58.483 | INFO     | __main__:run_scan:158 - ✅ Scan selesai: 0 sinyal aktif
+2026-04-25 18:30:01.341 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 0
+2026-04-25 18:30:07.546 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 1
+2026-04-25 18:30:59.151 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 0
+2026-04-25 18:31:12.217 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 1
+2026-04-25 18:31:22.408 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 0
+2026-04-25 18:31:24.512 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 1
+2026-04-25 18:33:58.775 | INFO     | __main__:run_scan:75 - 🔍 Mulai scan pasar...
+2026-04-25 18:33:58.775 | INFO     | __main__:run_scan:78 - 📰 Menganalisis sentimen & berita...
+2026-04-25 18:33:58.775 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: crisis_group
+2026-04-25 18:34:00.585 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: geopolitical_monitor
+2026-04-25 18:34:03.090 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: world_monitor
+2026-04-25 18:34:03.530 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: detik_finance
+2026-04-25 18:34:03.907 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: bisnis_com
+2026-04-25 18:34:04.347 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: kontan
+2026-04-25 18:34:04.698 | INFO     | engine.sentiment:analyze:115 - 📰 Sentiment: score=35.0 action=SELL news=40 geo_risk=critical
+2026-04-25 18:34:04.698 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>GEOPOLITICAL ALERT: CRITICAL</b>
+━━━━━━━━━━━━━━━━━━━
+⚠️ RISIKO TINGGI: Ketidakstabilan geopolit
+2026-04-25 18:34:04.699 | INFO     | engine.signal_engine:scan_all:197 - 🔍 Scanning 15 saham...
+2026-04-25 18:34:04.699 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBRI.JK (5m, 5d)
+2026-04-25 18:34:04.909 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:34:04.909 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBCA.JK (5m, 5d)
+2026-04-25 18:34:05.033 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBCA.JK: Diabaikan, score=41.6 (Mencari sinyal BUY saja)
+2026-04-25 18:34:05.034 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TLKM.JK (5m, 5d)
+2026-04-25 18:34:05.149 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ TLKM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:34:05.150 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BMRI.JK (5m, 5d)
+2026-04-25 18:34:05.265 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BMRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:34:05.265 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ASII.JK (5m, 5d)
+2026-04-25 18:34:05.395 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ASII.JK: Diabaikan, score=32.2 (Mencari sinyal BUY saja)
+2026-04-25 18:34:05.395 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: GOTO.JK (5m, 5d)
+2026-04-25 18:34:05.519 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ GOTO.JK: Diabaikan, score=29.0 (Mencari sinyal BUY saja)
+2026-04-25 18:34:05.520 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BRIS.JK (5m, 5d)
+2026-04-25 18:34:05.627 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BRIS.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:34:05.629 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EMTK.JK (5m, 5d)
+2026-04-25 18:34:05.754 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EMTK.JK: Diabaikan, score=34.4 (Mencari sinyal BUY saja)
+2026-04-25 18:34:05.754 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: PTBA.JK (5m, 5d)
+2026-04-25 18:34:05.863 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ PTBA.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:34:05.863 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: INCO.JK (5m, 5d)
+2026-04-25 18:34:05.976 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ INCO.JK: Diabaikan, score=32.6 (Mencari sinyal BUY saja)
+2026-04-25 18:34:05.977 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ANTM.JK (5m, 5d)
+2026-04-25 18:34:06.087 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ANTM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:34:06.087 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: UNTR.JK (5m, 5d)
+2026-04-25 18:34:06.204 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ UNTR.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:34:06.204 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: HMSP.JK (5m, 5d)
+2026-04-25 18:34:06.324 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ HMSP.JK: Diabaikan, score=36.7 (Mencari sinyal BUY saja)
+2026-04-25 18:34:06.325 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ICBP.JK (5m, 5d)
+2026-04-25 18:34:06.462 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ICBP.JK: Diabaikan, score=37.1 (Mencari sinyal BUY saja)
+2026-04-25 18:34:06.463 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EXCL.JK (5m, 5d)
+2026-04-25 18:34:06.573 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EXCL.JK: Diabaikan, score=27.6 (Mencari sinyal BUY saja)
+2026-04-25 18:34:06.573 | INFO     | engine.signal_engine:scan_all:223 - ✅ Scan selesai: 0 sinyal aktif dari 15 saham
+2026-04-25 18:34:08.099 | INFO     | __main__:run_scan:158 - ✅ Scan selesai: 0 sinyal aktif
+2026-04-25 18:34:27.857 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 0
+2026-04-25 18:34:28.802 | INFO     | dashboard.server:websocket_endpoint:58 - 🔌 Client connected. Total: 1
+2026-04-25 18:34:52.049 | INFO     | dashboard.server:websocket_endpoint:68 - 🔌 Client disconnected. Total: 0
+2026-04-25 18:39:08.421 | INFO     | __main__:run_scan:75 - 🔍 Mulai scan pasar...
+2026-04-25 18:39:08.421 | INFO     | __main__:run_scan:78 - 📰 Menganalisis sentimen & berita...
+2026-04-25 18:39:08.421 | INFO     | engine.sentiment:analyze:115 - 📰 Sentiment: score=35.0 action=SELL news=40 geo_risk=critical
+2026-04-25 18:39:08.421 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>GEOPOLITICAL ALERT: CRITICAL</b>
+━━━━━━━━━━━━━━━━━━━
+⚠️ RISIKO TINGGI: Ketidakstabilan geopolit
+2026-04-25 18:39:08.423 | INFO     | engine.signal_engine:scan_all:197 - 🔍 Scanning 15 saham...
+2026-04-25 18:39:08.423 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBRI.JK (5m, 5d)
+2026-04-25 18:39:08.641 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:39:08.641 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBCA.JK (5m, 5d)
+2026-04-25 18:39:08.772 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBCA.JK: Diabaikan, score=41.6 (Mencari sinyal BUY saja)
+2026-04-25 18:39:08.772 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TLKM.JK (5m, 5d)
+2026-04-25 18:39:08.911 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ TLKM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:39:08.912 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BMRI.JK (5m, 5d)
+2026-04-25 18:39:09.032 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BMRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:39:09.033 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ASII.JK (5m, 5d)
+2026-04-25 18:39:09.145 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ASII.JK: Diabaikan, score=32.2 (Mencari sinyal BUY saja)
+2026-04-25 18:39:09.145 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: GOTO.JK (5m, 5d)
+2026-04-25 18:39:09.262 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ GOTO.JK: Diabaikan, score=29.0 (Mencari sinyal BUY saja)
+2026-04-25 18:39:09.262 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BRIS.JK (5m, 5d)
+2026-04-25 18:39:09.379 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BRIS.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:39:09.380 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EMTK.JK (5m, 5d)
+2026-04-25 18:39:09.501 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EMTK.JK: Diabaikan, score=34.4 (Mencari sinyal BUY saja)
+2026-04-25 18:39:09.501 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: PTBA.JK (5m, 5d)
+2026-04-25 18:39:09.608 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ PTBA.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:39:09.608 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: INCO.JK (5m, 5d)
+2026-04-25 18:39:09.727 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ INCO.JK: Diabaikan, score=32.6 (Mencari sinyal BUY saja)
+2026-04-25 18:39:09.727 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ANTM.JK (5m, 5d)
+2026-04-25 18:39:09.840 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ANTM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:39:09.840 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: UNTR.JK (5m, 5d)
+2026-04-25 18:39:09.976 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ UNTR.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:39:09.977 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: HMSP.JK (5m, 5d)
+2026-04-25 18:39:10.102 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ HMSP.JK: Diabaikan, score=36.7 (Mencari sinyal BUY saja)
+2026-04-25 18:39:10.103 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ICBP.JK (5m, 5d)
+2026-04-25 18:39:10.224 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ICBP.JK: Diabaikan, score=37.1 (Mencari sinyal BUY saja)
+2026-04-25 18:39:10.224 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EXCL.JK (5m, 5d)
+2026-04-25 18:39:10.354 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EXCL.JK: Diabaikan, score=27.6 (Mencari sinyal BUY saja)
+2026-04-25 18:39:10.354 | INFO     | engine.signal_engine:scan_all:223 - ✅ Scan selesai: 0 sinyal aktif dari 15 saham
+2026-04-25 18:39:11.758 | INFO     | __main__:run_scan:158 - ✅ Scan selesai: 0 sinyal aktif
+2026-04-25 18:44:11.993 | INFO     | __main__:run_scan:75 - 🔍 Mulai scan pasar...
+2026-04-25 18:44:11.993 | INFO     | __main__:run_scan:78 - 📰 Menganalisis sentimen & berita...
+2026-04-25 18:45:01.304 | ERROR    | engine.sentiment:_fetch_gdelt:221 - ❌ GDELT error: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=geopolitical+risk+Asia+economy&mode=artlist&maxrecords=10&format=json&startdatetime=20260423184446 (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.gdeltproject.org', port=443) at 0x21ca7a33d30>, 'Connection to api.gdeltproject.org timed out. (connect timeout=15)'))
+2026-04-25 18:45:01.304 | INFO     | engine.sentiment:analyze:115 - 📰 Sentiment: score=35.0 action=SELL news=40 geo_risk=critical
+2026-04-25 18:45:01.304 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>GEOPOLITICAL ALERT: CRITICAL</b>
+━━━━━━━━━━━━━━━━━━━
+⚠️ RISIKO TINGGI: Ketidakstabilan geopolit
+2026-04-25 18:45:01.305 | INFO     | engine.signal_engine:scan_all:197 - 🔍 Scanning 15 saham...
+2026-04-25 18:45:01.305 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBRI.JK (5m, 5d)
+2026-04-25 18:45:01.686 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:45:01.686 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBCA.JK (5m, 5d)
+2026-04-25 18:45:01.815 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBCA.JK: Diabaikan, score=41.6 (Mencari sinyal BUY saja)
+2026-04-25 18:45:01.816 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TLKM.JK (5m, 5d)
+2026-04-25 18:45:01.931 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ TLKM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:45:01.932 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BMRI.JK (5m, 5d)
+2026-04-25 18:45:02.055 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BMRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:45:02.056 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ASII.JK (5m, 5d)
+2026-04-25 18:45:02.195 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ASII.JK: Diabaikan, score=32.2 (Mencari sinyal BUY saja)
+2026-04-25 18:45:02.196 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: GOTO.JK (5m, 5d)
+2026-04-25 18:45:02.311 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ GOTO.JK: Diabaikan, score=29.0 (Mencari sinyal BUY saja)
+2026-04-25 18:45:02.312 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BRIS.JK (5m, 5d)
+2026-04-25 18:45:02.449 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BRIS.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:45:02.450 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EMTK.JK (5m, 5d)
+2026-04-25 18:45:02.573 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EMTK.JK: Diabaikan, score=34.4 (Mencari sinyal BUY saja)
+2026-04-25 18:45:02.573 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: PTBA.JK (5m, 5d)
+2026-04-25 18:45:02.698 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ PTBA.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:45:02.698 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: INCO.JK (5m, 5d)
+2026-04-25 18:45:02.832 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ INCO.JK: Diabaikan, score=32.6 (Mencari sinyal BUY saja)
+2026-04-25 18:45:02.833 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ANTM.JK (5m, 5d)
+2026-04-25 18:45:02.968 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ANTM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:45:02.968 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: UNTR.JK (5m, 5d)
+2026-04-25 18:45:03.083 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ UNTR.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:45:03.083 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: HMSP.JK (5m, 5d)
+2026-04-25 18:45:03.204 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ HMSP.JK: Diabaikan, score=36.7 (Mencari sinyal BUY saja)
+2026-04-25 18:45:03.205 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ICBP.JK (5m, 5d)
+2026-04-25 18:45:03.312 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ICBP.JK: Diabaikan, score=37.1 (Mencari sinyal BUY saja)
+2026-04-25 18:45:03.313 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EXCL.JK (5m, 5d)
+2026-04-25 18:45:03.425 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EXCL.JK: Diabaikan, score=27.6 (Mencari sinyal BUY saja)
+2026-04-25 18:45:03.425 | INFO     | engine.signal_engine:scan_all:223 - ✅ Scan selesai: 0 sinyal aktif dari 15 saham
+2026-04-25 18:45:04.805 | INFO     | __main__:run_scan:158 - ✅ Scan selesai: 0 sinyal aktif
+2026-04-25 18:50:05.011 | INFO     | __main__:run_scan:75 - 🔍 Mulai scan pasar...
+2026-04-25 18:50:05.011 | INFO     | __main__:run_scan:78 - 📰 Menganalisis sentimen & berita...
+2026-04-25 18:50:05.012 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: crisis_group
+2026-04-25 18:50:06.729 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: geopolitical_monitor
+2026-04-25 18:50:09.204 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: world_monitor
+2026-04-25 18:50:10.173 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: detik_finance
+2026-04-25 18:50:10.546 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: bisnis_com
+2026-04-25 18:50:11.005 | INFO     | engine.sentiment:_fetch_rss:145 - 📡 Fetching RSS: kontan
+2026-04-25 18:50:11.301 | INFO     | engine.sentiment:analyze:115 - 📰 Sentiment: score=35.0 action=SELL news=40 geo_risk=critical
+2026-04-25 18:50:11.301 | INFO     | engine.telegram_notif:send:39 - [TELEGRAM DISABLED] 🔴 <b>GEOPOLITICAL ALERT: CRITICAL</b>
+━━━━━━━━━━━━━━━━━━━
+⚠️ RISIKO TINGGI: Ketidakstabilan geopolit
+2026-04-25 18:50:11.301 | INFO     | engine.signal_engine:scan_all:197 - 🔍 Scanning 15 saham...
+2026-04-25 18:50:11.302 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBRI.JK (5m, 5d)
+2026-04-25 18:50:11.526 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:50:11.526 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BBCA.JK (5m, 5d)
+2026-04-25 18:50:11.665 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BBCA.JK: Diabaikan, score=41.6 (Mencari sinyal BUY saja)
+2026-04-25 18:50:11.666 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: TLKM.JK (5m, 5d)
+2026-04-25 18:50:11.782 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ TLKM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:50:11.782 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BMRI.JK (5m, 5d)
+2026-04-25 18:50:11.900 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BMRI.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:50:11.901 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ASII.JK (5m, 5d)
+2026-04-25 18:50:12.013 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ASII.JK: Diabaikan, score=32.2 (Mencari sinyal BUY saja)
+2026-04-25 18:50:12.013 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: GOTO.JK (5m, 5d)
+2026-04-25 18:50:12.127 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ GOTO.JK: Diabaikan, score=29.0 (Mencari sinyal BUY saja)
+2026-04-25 18:50:12.128 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: BRIS.JK (5m, 5d)
+2026-04-25 18:50:12.262 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ BRIS.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:50:12.263 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EMTK.JK (5m, 5d)
+2026-04-25 18:50:12.404 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EMTK.JK: Diabaikan, score=34.4 (Mencari sinyal BUY saja)
+2026-04-25 18:50:12.405 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: PTBA.JK (5m, 5d)
+2026-04-25 18:50:12.526 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ PTBA.JK: Diabaikan, score=33.5 (Mencari sinyal BUY saja)
+2026-04-25 18:50:12.527 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: INCO.JK (5m, 5d)
+2026-04-25 18:50:12.640 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ INCO.JK: Diabaikan, score=32.6 (Mencari sinyal BUY saja)
+2026-04-25 18:50:12.640 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ANTM.JK (5m, 5d)
+2026-04-25 18:50:12.757 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ANTM.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:50:12.757 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: UNTR.JK (5m, 5d)
+2026-04-25 18:50:12.879 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ UNTR.JK: Diabaikan, score=35.8 (Mencari sinyal BUY saja)
+2026-04-25 18:50:12.880 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: HMSP.JK (5m, 5d)
+2026-04-25 18:50:13.008 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ HMSP.JK: Diabaikan, score=36.7 (Mencari sinyal BUY saja)
+2026-04-25 18:50:13.008 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: ICBP.JK (5m, 5d)
+2026-04-25 18:50:13.121 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ ICBP.JK: Diabaikan, score=37.1 (Mencari sinyal BUY saja)
+2026-04-25 18:50:13.122 | INFO     | engine.data_manager:get_stock_data:37 - 📥 Fetching data: EXCL.JK (5m, 5d)
+2026-04-25 18:50:13.236 | INFO     | engine.signal_engine:generate_signal:97 - ⚪ EXCL.JK: Diabaikan, score=27.6 (Mencari sinyal BUY saja)
+2026-04-25 18:50:13.236 | INFO     | engine.signal_engine:scan_all:223 - ✅ Scan selesai: 0 sinyal aktif dari 15 saham
+2026-04-25 18:50:14.569 | INFO     | __main__:run_scan:158 - ✅ Scan selesai: 0 sinyal aktif

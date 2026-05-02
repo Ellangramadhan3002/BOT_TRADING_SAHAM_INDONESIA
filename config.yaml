@@ -1,0 +1,163 @@
+# ============================================================
+# AutoTrader IDX — Configuration File
+# ============================================================
+# PENTING: Isi semua field yang bertanda [ISI INI]
+
+# --- Mode Trading ---
+trading_mode: "paper"          # "paper" = simulasi, "live" = uang nyata
+trading_style: "both"          # "swing", "scalping", atau "both"
+auto_execute: false             # true = eksekusi otomatis, false = rekomendasi saja
+
+# --- Modal & Risk Management ---
+capital:
+  total: 2000000               # Modal awal dalam Rupiah (2 juta)
+  max_per_trade_pct: 0.10      # Max 10% per trade = Rp 200.000
+  max_open_positions: 5        # Max 5 posisi bersamaan
+  daily_loss_limit_pct: 0.05   # Stop trading jika rugi >5% hari ini
+  stop_loss_pct: 0.03          # Stop Loss default 3%
+  take_profit_rr: 2.0          # Risk:Reward ratio = 1:2
+
+# --- Filter Saham (untuk modal 2 juta) ---
+stock_filter:
+  max_price: 2000              # Max harga per saham (Rp) - agar bisa beli min 10 lot
+  min_price: 50               # Min harga per saham
+  min_volume: 1000000          # Min volume harian
+  min_lots_affordable: 5       # Min lot yang bisa dibeli
+
+# --- Broker: IPOT (Indo Premier) ---
+broker:
+  name: "ipot"
+  base_url: "https://apidev.indopremier.com"
+  username: ""                 # [ISI INI] Username IPOT
+  password: ""                 # [ISI INI] Password IPOT
+  pin: ""                      # [ISI INI] PIN Trading IPOT
+  api_key: ""                  # [ISI INI] API Key IPOT (jika ada)
+  simulation_mode: true        # true = paper trading, false = live
+
+# --- Telegram Notifications ---
+telegram:
+  enabled: true
+  bot_token: ""                # [ISI INI] Token dari @BotFather
+  chat_id: ""                  # [ISI INI] Chat ID Telegram Anda
+  notify_on:
+    - "buy_signal"
+    - "sell_signal"
+    - "order_executed"
+    - "stop_loss_triggered"
+    - "daily_summary"
+    - "risk_alert"
+
+# --- Data Sources ---
+data:
+  primary: "yfinance"
+  refresh_interval_seconds: 60     # Update data setiap 60 detik
+  historical_days: 365              # Data historis 1 tahun
+  cache_enabled: true
+  cache_dir: "data/cache"
+
+# --- Geopolitical & Sentiment Sources (GRATIS) ---
+sentiment:
+  enabled: true
+  sources:
+    gdelt:
+      enabled: true
+      api_url: "https://api.gdeltproject.org/api/v2/doc/doc"
+      refresh_interval_minutes: 30
+    crisis_group:
+      enabled: true
+      rss_url: "https://www.crisisgroup.org/rss.xml"
+      refresh_interval_minutes: 60
+    geopolitical_monitor:
+      enabled: true
+      rss_url: "https://www.geopoliticalmonitor.com/feed/"
+      refresh_interval_minutes: 60
+    world_monitor:
+      enabled: true
+      rss_url: "https://world-monitor.com/feed/"
+      refresh_interval_minutes: 60
+    detik_finance:
+      enabled: true
+      rss_url: "https://finance.detik.com/rss"
+      refresh_interval_minutes: 15
+    bisnis_com:
+      enabled: true
+      rss_url: "https://www.bisnis.com/rss"
+      refresh_interval_minutes: 15
+    kontan:
+      enabled: true
+      rss_url: "https://investasi.kontan.co.id/rss/investasi"
+      refresh_interval_minutes: 15
+
+# --- Technical Indicators ---
+indicators:
+  rsi:
+    period: 14
+    oversold: 30
+    overbought: 70
+  macd:
+    fast: 12
+    slow: 26
+    signal: 9
+  bollinger:
+    period: 20
+    std_dev: 2.0
+  ema:
+    short: 9
+    medium: 20
+    long: 50
+    trend: 200
+  volume:
+    ma_period: 20
+    surge_multiplier: 2.0
+
+# --- Signal Engine Weights ---
+signal_weights:
+  technical: 0.45
+  sentiment: 0.30
+  macro: 0.25
+
+# --- Scoring Thresholds ---
+signal_thresholds:
+  strong_buy: 75
+  buy: 60
+  hold_min: 40
+  sell: 30
+  strong_sell: 20
+
+# --- Web Dashboard ---
+dashboard:
+  host: "0.0.0.0"
+  port: 8080
+  auto_open_browser: true
+  theme: "dark"
+
+# --- Watchlist Default (saham harga terjangkau di BEI) ---
+watchlist_default:
+  - "BBRI.JK"    # Bank Rakyat Indonesia
+  - "BBCA.JK"    # Bank Central Asia
+  - "TLKM.JK"    # Telkom Indonesia
+  - "BMRI.JK"    # Bank Mandiri
+  - "ASII.JK"    # Astra International
+  - "GOTO.JK"    # GoTo (Gojek Tokopedia)
+  - "BRIS.JK"    # Bank Syariah Indonesia
+  - "EMTK.JK"    # Elang Mahkota Teknologi
+  - "PTBA.JK"    # Bukit Asam
+  - "INCO.JK"    # Vale Indonesia
+  - "ANTM.JK"    # Aneka Tambang
+  - "UNTR.JK"    # United Tractors
+  - "HMSP.JK"    # HM Sampoerna
+  - "ICBP.JK"    # Indofood CBP
+  - "EXCL.JK"    # XL Axiata
+
+# --- Scalping Specific ---
+scalping:
+  timeframe: "5m"              # 5 menit
+  min_profit_pct: 0.005        # Min profit 0.5% untuk close
+  max_hold_hours: 6            # Max pegang 6 jam
+  active_hours: "09:00-15:45"  # Jam trading BEI
+
+# --- Swing Specific ---
+swing:
+  timeframe: "1d"              # Daily
+  min_profit_pct: 0.05         # Min profit 5%
+  max_hold_days: 14            # Max pegang 14 hari

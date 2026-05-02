@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AutoTrader IDX — Trading Terminal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<script src="https://cdn.jsdelivr.net/npm/lightweight-charts@4.1.3/dist/lightweight-charts.standalone.production.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.2/dist/chart.umd.min.js"></script>
+<link rel="stylesheet" href="/static/css/style.css?v=5">
+</head>
+<body>
+<!-- ============ HEADER ============ -->
+<header class="header">
+  <div class="header-left">
+    <div class="logo">
+      <span class="logo-icon">⚡</span>
+      <span class="logo-text">AutoTrader <span class="logo-idx">IDX</span></span>
+    </div>
+    <div class="market-status" id="market-status">
+      <span class="status-dot" id="status-dot"></span>
+      <span id="status-text">Memuat...</span>
+    </div>
+  </div>
+
+  <div class="header-center">
+    <div class="ihsg-card" id="ihsg-display">
+      <span class="ihsg-label">IHSG</span>
+      <span class="ihsg-price" id="ihsg-price">—</span>
+      <span class="ihsg-change" id="ihsg-change">—</span>
+    </div>
+    <div class="index-mini" id="dji-display">
+      <span class="idx-label">DJI</span>
+      <span class="idx-val" id="dji-val">—</span>
+    </div>
+    <div class="index-mini" id="sp500-display">
+      <span class="idx-label">S&P500</span>
+      <span class="idx-val" id="sp500-val">—</span>
+    </div>
+    <div class="index-mini" id="hsi-display">
+      <span class="idx-label">HSI</span>
+      <span class="idx-val" id="hsi-val">—</span>
+    </div>
+  </div>
+
+  <div class="header-right">
+    <div class="geo-risk-badge" id="geo-risk">
+      <span class="geo-icon">🌍</span>
+      <span id="geo-text">GEO: LOADING</span>
+    </div>
+    <div class="mode-toggle-group">
+      <button class="mode-btn active" id="btn-paper" onclick="setMode('paper')">📋 PAPER</button>
+      <button class="mode-btn" id="btn-live" onclick="setMode('live')">💸 LIVE</button>
+    </div>
+    <label class="auto-toggle">
+      <input type="checkbox" id="auto-checkbox" onchange="toggleAuto(this)">
+      <span class="auto-slider"></span>
+      <span class="auto-label" id="auto-label">AUTO OFF</span>
+    </label>
+    <div class="connection-status" id="conn-status">
+      <span class="conn-dot disconnected"></span>
+      <span>OFFLINE</span>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MAIN LAYOUT ============ -->
+<main class="main-layout">
+
+  <!-- ===== LEFT SIDEBAR: WATCHLIST ===== -->
+  <aside class="sidebar-left">
+    <div class="sidebar-section">
+      <div class="section-header">
+        <h3>📋 WATCHLIST</h3>
+        <button class="btn-add" onclick="showAddWatchlist()">+</button>
+      </div>
+      <div class="add-ticker-form" id="add-form" style="display:none">
+        <input type="text" id="ticker-input" placeholder="BBCA.JK" maxlength="12">
+        <button onclick="addWatchlist()">✓</button>
+      </div>
+      <div class="watchlist-container" id="watchlist-list">
+        <!-- Dinamis -->
+      </div>
+    </div>
+
+    <div class="resizer-y"></div>
+
+    <!-- Portfolio Summary -->
+    <div class="sidebar-section portfolio-box" id="pf-section">
+      <div class="section-header"><h3>💰 PORTFOLIO</h3></div>
+      <div class="portfolio-grid">
+        <div class="pf-item">
+          <span class="pf-label">Modal</span>
+          <span class="pf-val" id="pf-capital">Rp 2.000.000</span>
+        </div>
+        <div class="pf-item">
+          <span class="pf-label">Nilai</span>
+          <span class="pf-val" id="pf-value">—</span>
+        </div>
+        <div class="pf-item">
+          <span class="pf-label">P&L Hari</span>
+          <span class="pf-val" id="pf-daily-pnl">—</span>
+        </div>
+        <div class="pf-item">
+          <span class="pf-label">Total P&L</span>
+          <span class="pf-val" id="pf-total-pnl">—</span>
+        </div>
+        <div class="pf-item">
+          <span class="pf-label">Winrate</span>
+          <span class="pf-val accent" id="pf-winrate">—</span>
+        </div>
+        <div class="pf-item">
+          <span class="pf-label">Trades</span>
+          <span class="pf-val" id="pf-trades">0</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Open Positions -->
+    <div class="resizer-y"></div>
+    <div class="sidebar-section" id="pos-section">
+      <div class="section-header"><h3>📂 POSISI TERBUKA</h3></div>
+      <div id="open-positions" class="positions-list">
+        <div class="empty-state">Belum ada posisi</div>
+      </div>
+    </div>
+  </aside>
+
+  <div class="resizer-x" id="resizer-left"></div>
+
+  <!-- ===== CENTER: CHART + SIGNALS ===== -->
+  <section class="center-panel">
+
+    <!-- Chart Controls -->
+    <div class="chart-controls">
+      <div class="ticker-selector">
+        <select id="chart-ticker" onchange="loadChart(this.value)">
+          <option value="BBRI.JK">BBRI.JK</option>
+        </select>
+        <button class="btn-scan" onclick="triggerScan()" id="scan-btn">
+          <span id="scan-icon">🔍</span> SCAN PASAR
+        </button>
+      </div>
+      <div class="timeframe-btns">
+        <button class="tf-btn active" onclick="setTimeframe('1d','1mo')">1M</button>
+        <button class="tf-btn" onclick="setTimeframe('1d','3mo')">3M</button>
+        <button class="tf-btn" onclick="setTimeframe('1d','6mo')">6M</button>
+        <button class="tf-btn" onclick="setTimeframe('1d','1y')">1Y</button>
+        <button class="tf-btn" onclick="setTimeframe('5m','5d')">5D</button>
+        <button class="tf-btn" onclick="setTimeframe('1h','1mo')">1H</button>
+      </div>
+    </div>
+
+    <!-- Candlestick Chart -->
+    <div class="chart-wrapper">
+      <div id="main-chart"></div>
+      <div class="chart-overlay-info">
+        <div class="chart-price-info" id="chart-price-info"></div>
+      </div>
+    </div>
+
+    <!-- Indicator Bar -->
+    <div class="indicator-bar" id="indicator-bar">
+      <div class="ind-item">
+        <span class="ind-label">RSI</span>
+        <span class="ind-val" id="ind-rsi">—</span>
+      </div>
+      <div class="ind-item">
+        <span class="ind-label">MACD</span>
+        <span class="ind-val" id="ind-macd">—</span>
+      </div>
+      <div class="ind-item">
+        <span class="ind-label">BB</span>
+        <span class="ind-val" id="ind-bb">—</span>
+      </div>
+      <div class="ind-item">
+        <span class="ind-label">EMA TREND</span>
+        <span class="ind-val" id="ind-ema">—</span>
+      </div>
+      <div class="ind-item">
+        <span class="ind-label">VOLUME</span>
+        <span class="ind-val" id="ind-vol">—</span>
+      </div>
+      <div class="ind-item">
+        <span class="ind-label">PATTERN</span>
+        <span class="ind-val" id="ind-pattern">—</span>
+      </div>
+      <div class="ind-item score-item">
+        <span class="ind-label">TECH SCORE</span>
+        <span class="ind-val big-score" id="ind-score">—</span>
+      </div>
+    </div>
+    
+    <div class="resizer-y"></div>
+
+    <!-- Active Signals Grid -->
+    <div class="signals-section">
+      <div class="section-header">
+        <h3>🎯 SINYAL AKTIF</h3>
+        <span class="signal-count" id="signal-count">0 sinyal</span>
+      </div>
+      <div class="signals-grid" id="signals-grid">
+        <div class="empty-signal">
+          <div class="empty-icon">🔍</div>
+          <div>Klik "SCAN PASAR" untuk mulai analisis</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="resizer-x" id="resizer-right"></div>
+
+  <!-- ===== RIGHT SIDEBAR: NEWS + SENTIMENT ===== -->
+  <aside class="sidebar-right">
+
+    <!-- Sentiment Score -->
+    <div class="sidebar-section sentiment-box">
+      <div class="section-header"><h3>📰 SENTIMEN PASAR</h3></div>
+      <div class="sentiment-gauge-wrap">
+        <canvas id="sentiment-gauge" width="200" height="110"></canvas>
+        <div class="sentiment-score-label" id="sent-score-label">50</div>
+        <div class="sentiment-action" id="sent-action">NEUTRAL</div>
+      </div>
+      <div class="sentiment-detail">
+        <div class="sent-row">
+          <span>🇮🇩 Indonesia</span>
+          <span id="sent-indo">Netral</span>
+        </div>
+        <div class="sent-row">
+          <span>🌍 Global</span>
+          <span id="sent-global">Netral</span>
+        </div>
+        <div class="sent-row">
+          <span>⚔️ Geo Risk</span>
+          <span id="sent-geo">LOW</span>
+        </div>
+      </div>
+      <div class="sentiment-summary" id="sent-summary">Memuat analisis sentimen...</div>
+    </div>
+
+    <div class="resizer-y"></div>
+
+    <!-- News Feed -->
+    <div class="sidebar-section news-section" id="news-section">
+      <div class="section-header">
+        <h3>📡 BERITA TERKINI</h3>
+        <span class="news-sources">GDELT • CrisisGroup • Detik</span>
+      </div>
+      <div class="news-feed" id="news-feed">
+        <div class="news-loading">Memuat berita...</div>
+      </div>
+    </div>
+
+    <div class="resizer-y"></div>
+
+    <!-- Alert Log -->
+    <div class="sidebar-section" id="log-section">
+      <div class="section-header"><h3>🔔 LOG AKTIVITAS</h3></div>
+      <div class="alert-log" id="alert-log">
+        <div class="log-entry">⚡ Sistem AutoTrader IDX siap</div>
+      </div>
+    </div>
+  </aside>
+
+</main>
+
+<!-- ============ SIGNAL DETAIL MODAL ============ -->
+<div class="modal-overlay" id="modal-overlay" onclick="closeModal()">
+  <div class="modal" id="signal-modal" onclick="event.stopPropagation()">
+    <div class="modal-header">
+      <h2 id="modal-title">Detail Sinyal</h2>
+      <button class="modal-close" onclick="closeModal()">✕</button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+    <div class="modal-footer">
+      <button class="btn-buy" id="modal-buy-btn" onclick="executeFromModal('BUY')">
+        ✅ EKSEKUSI BUY
+      </button>
+      <button class="btn-sell" id="modal-sell-btn" onclick="executeFromModal('SELL')">
+        ❌ EKSEKUSI SELL
+      </button>
+      <button class="btn-cancel" onclick="closeModal()">Lewati</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ TOAST NOTIFICATIONS ============ -->
+<div class="toast-container" id="toast-container"></div>
+
+<script src="/static/js/app.js?v=6"></script>
+</body>
+</html>
